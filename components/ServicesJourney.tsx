@@ -1,9 +1,11 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { ArrowRight } from "lucide-react";
-import { services } from "@/lib/content";
+import { serviceVideos, services } from "@/lib/content";
 import { serviceIcons } from "./serviceIcons";
 import SectionMore from "./SectionMore";
+import JourneyHighlight from "./JourneyHighlight";
+import VideoButton from "./VideoButton";
 
 /* Del índigo al aguamarina: cada escalón sube un tono. */
 const tones = ["#0F2C59", "#124A82", "#0A7C8C", "#00A88F"];
@@ -11,7 +13,8 @@ const tones = ["#0F2C59", "#124A82", "#0A7C8C", "#00A88F"];
 /*
  * Los servicios como escalones del ciclo de vida del cliente. La numeración
  * es real: es el orden en que un cliente los recorre. Todo el escalón es
- * clicable y reacciona al hover en conjunto.
+ * clicable y reacciona al hover en conjunto; al hacer scroll se resalta un
+ * escalón a la vez (JourneyHighlight). Cada servicio tiene su video.
  */
 export default function ServicesJourney() {
   return (
@@ -27,7 +30,7 @@ export default function ServicesJourney() {
           </p>
         </div>
 
-        <ol className="journey-steps" data-reveal-group>
+        <ol className="journey-steps" id="journey-steps" data-reveal-group>
           {services.map((service, index) => {
             const Icon = serviceIcons[service.icon];
             return (
@@ -58,6 +61,9 @@ export default function ServicesJourney() {
                     Ver el servicio
                     <ArrowRight size={15} strokeWidth={2} aria-hidden="true" />
                   </Link>
+                  {serviceVideos[service.slug] ? (
+                    <VideoButton video={serviceVideos[service.slug]} label="Ver el video" />
+                  ) : null}
                 </div>
 
                 <div className="journey-slab" aria-hidden="true">
@@ -67,6 +73,7 @@ export default function ServicesJourney() {
             );
           })}
         </ol>
+        <JourneyHighlight listId="journey-steps" />
 
         <SectionMore href="/servicios">Ver todos los servicios</SectionMore>
       </div>

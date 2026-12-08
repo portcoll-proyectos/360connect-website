@@ -1493,32 +1493,32 @@ main > .page-cta:last-child {
     filter 0.4s var(--ease-soft);
 }
 
-.journey-step:is(:hover, :focus-within) .journey-icon {
+.journey-step:is(:hover, :focus-within, .is-active) .journey-icon {
   background: var(--tone);
   color: #fff;
   transform: translateY(-6px);
   box-shadow: 0 14px 26px -12px var(--tone);
 }
 
-.journey-step:is(:hover, :focus-within) .journey-icon svg {
+.journey-step:is(:hover, :focus-within, .is-active) .journey-icon svg {
   transform: rotate(-10deg) scale(1.06);
 }
 
-.journey-step:is(:hover, :focus-within) h3::after {
+.journey-step:is(:hover, :focus-within, .is-active) h3::after {
   transform: scaleX(1);
 }
 
-.journey-step:is(:hover, :focus-within) .journey-offers li {
+.journey-step:is(:hover, :focus-within, .is-active) .journey-offers li {
   border-color: var(--tone);
   color: var(--tone);
   transform: translateY(-2px);
 }
 
-.journey-step:is(:hover, :focus-within) .journey-link {
+.journey-step:is(:hover, :focus-within, .is-active) .journey-link {
   background-size: 100% 2px;
 }
 
-.journey-step:is(:hover, :focus-within) .journey-link svg {
+.journey-step:is(:hover, :focus-within, .is-active) .journey-link svg {
   translate: 5px 0;
 }
 
@@ -1529,7 +1529,7 @@ main > .page-cta:last-child {
 
 @media (min-width: 601px) {
   /* El escalón se levanta, como si lo pisaras. */
-  .journey-step:is(:hover, :focus-within) .journey-slab span {
+  .journey-step:is(:hover, :focus-within, .is-active) .journey-slab span {
     transform: rotateX(56deg) rotateZ(-32deg) translateZ(22px);
     box-shadow:
       9px 12px 0 color-mix(in srgb, var(--tone) 72%, #000000),
@@ -1542,6 +1542,194 @@ main > .page-cta:last-child {
   .journey-steps:has(.journey-step:hover) .journey-step:not(:hover) {
     filter: opacity(0.5) saturate(0.6);
   }
+}
+
+/* Al bajar o subir por la sección, se resalta un servicio a la vez
+   (components/JourneyHighlight.tsx). */
+.journey-steps.is-live .journey-step:not(.is-active) {
+  filter: opacity(0.5) saturate(0.6);
+}
+
+/* El botón del video queda por encima del enlace que cubre el escalón. */
+.journey-copy .video-btn {
+  position: relative;
+  z-index: 2;
+  margin-top: 14px;
+}
+
+/* ---------- Botón y ventana de video ---------- */
+
+.video-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 14px 6px 6px;
+  border: 1px solid color-mix(in srgb, var(--tone, var(--accent-strong)) 35%, transparent);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--tone, var(--accent-strong));
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.3s var(--ease-soft),
+    color 0.3s var(--ease-soft),
+    border-color 0.3s var(--ease-soft);
+}
+
+.video-btn-icon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--tone, var(--accent-strong));
+  color: #fff;
+  transition: transform 0.4s var(--ease);
+}
+
+.video-btn:hover {
+  border-color: var(--tone, var(--accent-strong));
+}
+
+.video-btn:hover .video-btn-icon {
+  transform: scale(1.12);
+}
+
+.video-btn:focus-visible {
+  outline: 2px solid var(--tone, var(--accent-strong));
+  outline-offset: 3px;
+}
+
+/* En el hero, sobre fondo oscuro: un botón redondo que late. */
+.hero-video {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 6px 0 2px;
+  border: 0;
+  background: none;
+  color: var(--on-dark);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-video .video-btn-icon {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  background: var(--accent);
+  color: #0b2147;
+}
+
+.hero-video .video-btn-icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  animation: video-pulse 2.2s var(--ease-soft) infinite;
+}
+
+.hero-video:hover .video-btn-icon {
+  transform: scale(1.08);
+}
+
+.hero-video:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 999px;
+}
+
+@keyframes video-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-video .video-btn-icon::after {
+    animation: none;
+  }
+}
+
+.video-dialog {
+  width: min(1100px, 94vw);
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: #0b2147;
+  color: #fff;
+  overflow: hidden;
+  box-shadow: 0 40px 120px rgba(0, 0, 0, 0.5);
+}
+
+.video-dialog::backdrop {
+  background: rgba(6, 18, 40, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+.video-dialog[open] {
+  animation: video-in 0.35s var(--ease);
+}
+
+@keyframes video-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+}
+
+.video-dialog-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 10px 10px 20px;
+}
+
+.video-dialog-bar p {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.video-dialog-close {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  cursor: pointer;
+}
+
+.video-dialog-close:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.video-dialog-close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.video-dialog video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
 }
 
 /* ---------- Quiénes somos: animación ---------- */
@@ -2119,4 +2307,8 @@ main > .page-cta:last-child {
   .deck-frame-actions .btn {
     flex: 1;
   }
+}
+
+.svc-summary-wrap .video-btn {
+  margin-top: 16px;
 }

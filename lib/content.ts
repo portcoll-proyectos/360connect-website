@@ -502,3 +502,21 @@ export const serviceOptions = [
   "Aún no lo tengo claro",
   ...services.map((service) => service.title),
 ];
+
+/* Videos comerciales (videos/remotion). Versiones web en public/videos. */
+export const serviceVideos: Record<string, { src: string; poster: string; title: string }> = {
+  ventas: { src: "/videos/ventas.mp4", poster: "/videos/ventas.jpg", title: "Ventas · 360°Connect" },
+  "back-office": { src: "/videos/back-office.mp4", poster: "/videos/back-office.jpg", title: "Back office · 360°Connect" },
+  "customer-experience": {
+    src: "/videos/customer-experience.mp4",
+    poster: "/videos/customer-experience.jpg",
+    title: "Customer Experience · 360°Connect",
+  },
+  cobranza: { src: "/videos/cobranza.mp4", poster: "/videos/cobranza.jpg", title: "Cobranza 360° · 360°Connect" },
+};
+
+export const overviewVideo = {
+  src: "/videos/360connect.mp4",
+  poster: "/videos/360connect.jpg",
+  title: "Los cuatro servicios de 360°Connect",
+};

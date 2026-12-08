@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
-import { channels } from "@/lib/content";
+import { channels, overviewVideo } from "@/lib/content";
 import { channelIcons } from "./icons";
 import { useCanvasLoop } from "./useCanvasLoop";
+import VideoButton from "./VideoButton";
 
 /* Hero: un dial de 360° con los cinco canales y, detrás, la voz del cliente:
    ondas que conversan solas, suben con cada cambio de canal y vibran con el
@@ -245,6 +246,7 @@ export default function Hero() {
               Ver servicios
               <ArrowDown size={17} strokeWidth={2} aria-hidden="true" />
             </Link>
+            <VideoButton video={overviewVideo} label="Mira el video" className="hero-video" />
           </div>
         </div>
 

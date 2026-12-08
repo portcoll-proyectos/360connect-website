@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import VideoButton from "@/components/VideoButton";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { PageCta, PageHero, PageShell } from "@/components/PageShell";
 import { serviceIcons } from "@/components/serviceIcons";
 import Process from "@/components/Process";
-import { services } from "@/lib/content";
+import { services, serviceVideos } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Servicios",
@@ -61,7 +62,12 @@ export default function ServicesPage() {
                     </p>
                     <h2 id={`${service.slug}-title`}>{service.title}</h2>
                   </div>
-                  <p className="svc-summary">{service.summary}</p>
+                  <div className="svc-summary-wrap">
+                    <p className="svc-summary">{service.summary}</p>
+                    {serviceVideos[service.slug] ? (
+                      <VideoButton video={serviceVideos[service.slug]} label={`Ver el video de ${service.title}`} />
+                    ) : null}
+                  </div>
                 </header>
 
                 <ol className="svc-offers" data-reveal-group>
