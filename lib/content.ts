@@ -137,18 +137,6 @@ export const included = {
   ],
 } as const;
 
-export const sectors = [
-  "Bancos, cooperativas y financieras",
-  "Aseguradoras",
-  "Automotriz",
-  "Comercial y retail con crédito directo",
-  "Fiduciarias",
-  "Construcción e inmobiliarias",
-  "Industrial",
-  "Telcos y servicios básicos",
-  "Empresas que tercerizan su contact center",
-];
-
 export type Offer = {
   title: string;
   /* Indicador o herramienta que acompaña a la fase, si aplica. */

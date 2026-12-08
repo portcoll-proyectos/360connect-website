@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Check } from "lucide-react";
 import CollectionCycle from "@/components/CollectionCycle";
-import Sectors from "@/components/Sectors";
 import { PageCta, PageHero, PageShell } from "@/components/PageShell";
 import { relationship, valueProposition } from "@/lib/content";
 
@@ -30,8 +29,6 @@ export default function CollectionPage() {
           <CollectionCycle />
         </div>
       </section>
-
-      <Sectors />
 
       <section className="collection-promise" aria-labelledby="promesa-title">
         <div className="container collection-promise-grid">
