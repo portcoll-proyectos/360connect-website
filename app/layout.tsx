@@ -5,8 +5,10 @@ import "./globals.css";
 import "./sections.css";
 import "./pages.css";
 import "./connect.css";
+import "./splash.css";
 import SmoothScroll from "@/components/SmoothScroll";
 import ScrollAnimations from "@/components/ScrollAnimations";
+import IntroLoader, { introBootScript } from "@/components/IntroLoader";
 import { site } from "@/lib/content";
 
 /* La palabra "Connect" del logotipo es Montserrat: la usamos en todo el sitio. */
@@ -63,8 +65,10 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es-EC" className={montserrat.variable}>
+    <html lang="es-EC" className={montserrat.variable} suppressHydrationWarning>
       <body>
+        <script dangerouslySetInnerHTML={{ __html: introBootScript }} />
+        <IntroLoader />
         <SmoothScroll />
         <ScrollAnimations />
         {children}

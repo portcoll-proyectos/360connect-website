@@ -1,0 +1,467 @@
+/* ---------- Pantalla de entrada (IntroLoader) ----------
+   Adaptada del loader de Evoluth a la marca de 360°Connect: fondo índigo,
+   red en plata y aguamarina, anillo de grados y la chispa solo en la barra. */
+
+/* Mientras el loader está arriba, la página espera: sus animaciones CSS se
+   quedan en el primer fotograma y arrancan al levantarse la cortina. */
+html.splash-active {
+  overflow: hidden;
+}
+
+html.splash-active body > :not(.splash) *,
+html.splash-active body > :not(.splash) *::before,
+html.splash-active body > :not(.splash) *::after {
+  animation-play-state: paused !important;
+}
+
+.splash {
+  --splash-bg: #0b2147;
+  --splash-bg-2: #17427a;
+  --splash-ink: #ffffff;
+  --splash-muted: #b9c2d0;
+  --splash-line: rgba(255, 255, 255, 0.16);
+  --splash-glow: rgba(0, 168, 143, 0.28);
+  --splash-chip: rgba(255, 255, 255, 0.07);
+  --splash-mx: 50%;
+  --splash-my: 50%;
+  --splash-rx: 0deg;
+  --splash-ry: 0deg;
+  --splash-p: 0;
+
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(70% 60% at 50% 45%, var(--splash-bg-2), transparent 75%),
+    var(--splash-bg);
+  color: var(--splash-ink);
+  font-family: var(--font-montserrat), "Segoe UI", Arial, sans-serif;
+  clip-path: inset(0 0 0 0);
+  /* Sin JavaScript, se retira sola para no bloquear la página. */
+  animation: splash-failsafe 0s linear 9s forwards;
+}
+
+@keyframes splash-failsafe {
+  to {
+    visibility: hidden;
+    opacity: 0;
+  }
+}
+
+.splash-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  animation: splash-fade 1.2s var(--ease) 0.15s forwards;
+}
+
+/* Foco de luz que sigue al cursor. */
+.splash-spot {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(420px circle at var(--splash-mx) var(--splash-my), var(--splash-glow), transparent 70%);
+  pointer-events: none;
+}
+
+.splash-stage {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: clamp(26px, 4vh, 40px);
+  padding: 24px;
+  perspective: 900px;
+}
+
+/* Los logos se inclinan hacia el cursor. */
+.splash-logos {
+  display: flex;
+  align-items: center;
+  gap: clamp(28px, 4.5vw, 64px);
+  transform: rotateX(var(--splash-rx)) rotateY(var(--splash-ry));
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.splash-logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  transition:
+    transform 320ms var(--ease-out-strong),
+    filter 320ms var(--ease-out-strong);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .splash-logo:hover {
+    transform: translateZ(40px) scale(1.06);
+    filter: drop-shadow(0 0 22px rgba(0, 168, 143, 0.55));
+  }
+}
+
+/* Logo de la Corporación: entra girando, como en Evoluth. */
+.splash-logo-eljuri {
+  justify-content: center;
+  width: clamp(110px, 12vw, 170px);
+  aspect-ratio: 1;
+  opacity: 0;
+  animation: splash-pop 900ms var(--ease-out-strong) 0.25s forwards;
+}
+
+.splash-eljuri-mark {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  background: #ffffff;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+/* 360°Connect: marca en su anillo y la palabra, uno al lado del otro. */
+.splash-logo-360 {
+  gap: clamp(18px, 2.4vw, 32px);
+}
+
+/* Marca: entra girando dentro del anillo de grados. */
+.splash-logo-mark {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: clamp(110px, 12vw, 170px);
+  aspect-ratio: 1;
+  opacity: 0;
+  animation: splash-pop 900ms var(--ease-out-strong) 0.75s forwards;
+}
+
+.splash-mark {
+  width: 62%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.splash-mark .brand-mark-blades {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: splash-spin 1.6s var(--ease-out-strong) 0.25s both;
+}
+
+.splash-mark .brand-mark-spark {
+  animation: splash-spark 2.4s ease-in-out 1s infinite;
+}
+
+.splash-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.splash-ring line {
+  stroke: rgba(255, 255, 255, 0.28);
+  stroke-width: 1.2;
+}
+
+.splash-ring line.is-major {
+  stroke: #00a88f;
+  stroke-width: 2;
+}
+
+.splash-ring-track,
+.splash-ring-arc {
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.splash-ring-track {
+  stroke: transparent;
+}
+
+/* El arco avanza con la carga, de 0° a 360°, desde arriba. */
+.splash-ring-arc {
+  stroke: #00a88f;
+  stroke-linecap: round;
+  stroke-dasharray: 360;
+  stroke-dashoffset: calc(360 - var(--splash-p));
+  transform: rotate(-90deg);
+}
+
+/* Separador que se dibuja con un punto de luz que lo recorre. */
+.splash-divider {
+  position: relative;
+  width: 1.5px;
+  height: clamp(110px, 14vw, 170px);
+  background: var(--splash-line);
+  transform: scaleY(0);
+  animation: splash-grow 700ms var(--ease-out-strong) 0.55s forwards;
+}
+
+.splash-divider span {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 5px;
+  height: 22px;
+  translate: -50% 0;
+  border-radius: 99px;
+  background: linear-gradient(180deg, transparent, #00c4a8, transparent);
+  animation: splash-travel 1.8s var(--ease-in-out-strong) 1.2s infinite;
+  opacity: 0;
+}
+
+/* Palabra "360°Connect": se descubre de izquierda a derecha. */
+.splash-word {
+  position: relative;
+  display: block;
+  font-size: clamp(34px, 4.6vw, 68px);
+  clip-path: inset(0 100% 0 0);
+  animation: splash-wipe 900ms var(--ease-out-strong) 1.15s forwards;
+}
+
+.splash-word .wordmark-360 {
+  color: #00a88f;
+}
+
+.splash-caption {
+  margin: 0;
+  font-size: clamp(13px, 1.1vw, 15px);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--splash-muted);
+  opacity: 0;
+  animation: splash-fade 800ms var(--ease) 1.5s forwards;
+}
+
+.splash-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: min(300px, 70vw);
+  opacity: 0;
+  animation: splash-fade 600ms var(--ease) 0.4s forwards;
+}
+
+.splash-bar {
+  position: relative;
+  flex: 1;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: var(--splash-line);
+}
+
+/* La chispa naranja solo en la punta del avance. */
+.splash-bar span {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #1d5689, #00a88f 82%, #ffae00);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.splash-count {
+  min-width: 4.5ch;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  color: var(--splash-ink);
+}
+
+.splash-tools {
+  position: absolute;
+  top: clamp(16px, 3vw, 28px);
+  right: clamp(16px, 3vw, 28px);
+  display: flex;
+  gap: 8px;
+  opacity: 0;
+  animation: splash-fade 600ms var(--ease) 0.6s forwards;
+}
+
+.splash-tool {
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--splash-line);
+  border-radius: 999px;
+  background: var(--splash-chip);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--splash-ink);
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease,
+    scale 160ms var(--ease-out-strong);
+}
+
+.splash-tool:active {
+  scale: 0.95;
+}
+
+.splash-tool:focus-visible {
+  outline: 2px solid #00a88f;
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .splash-tool:hover {
+    border-color: #00a88f;
+  }
+}
+
+/* Salida: el contenido se aleja y la cortina sube. */
+.splash.is-leaving {
+  pointer-events: none;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 760ms var(--ease-in-out-strong) 180ms;
+}
+
+.splash.is-leaving .splash-stage {
+  transform: translateY(-28px) scale(0.96);
+  opacity: 0;
+  transition:
+    transform 500ms var(--ease-out-strong),
+    opacity 400ms ease;
+}
+
+.splash.is-leaving .splash-tools {
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+@keyframes splash-fade {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes splash-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.85) rotate(-25deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes splash-spin {
+  from {
+    transform: rotate(-200deg) scale(0.6);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes splash-spark {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.5);
+  }
+}
+
+@keyframes splash-grow {
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes splash-travel {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  20%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 22px);
+    opacity: 0;
+  }
+}
+
+@keyframes splash-wipe {
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@media (max-width: 560px) {
+  .splash-logos {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .splash-logo-eljuri {
+    width: 96px;
+  }
+
+  .splash-logo-mark {
+    width: 84px;
+  }
+
+  .splash-word {
+    font-size: 34px;
+  }
+
+  .splash-divider {
+    width: 64px;
+    height: 1.5px;
+    transform: scaleX(0);
+    animation-name: splash-grow-x;
+  }
+
+  .splash-divider span {
+    display: none;
+  }
+}
+
+@keyframes splash-grow-x {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash,
+  .splash * {
+    animation-duration: 1ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .splash {
+    animation: splash-failsafe 0s linear 9s forwards !important;
+  }
+
+  .splash-logos {
+    transform: none;
+  }
+
+  .splash.is-leaving {
+    clip-path: none;
+    opacity: 0;
+    transition: opacity 280ms ease;
+  }
+}

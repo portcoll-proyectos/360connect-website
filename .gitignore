@@ -12,3 +12,7 @@ next-env.d.ts
 # Material fuente (presentaciones, brochure, manual): no se publica
 360 CONNECT/
 .vercel
+
+# Producción de videos: dependencias y renders
+videos/node_modules/
+videos/out/
