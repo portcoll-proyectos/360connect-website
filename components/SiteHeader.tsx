@@ -11,6 +11,7 @@ import NavMenu from "./NavMenu";
 import { navMenus } from "./navMenus";
 
 const mobileNav = [
+  { label: "Inicio", href: "/" },
   ...nav,
 ];
 
@@ -125,6 +126,13 @@ export default function SiteHeader() {
           </Link>
 
           <nav className="header-nav" aria-label="Navegación principal">
+            <Link
+              href="/"
+              className={`header-nav-link${pathname === "/" ? " is-current" : ""}`}
+              aria-current={pathname === "/" ? "page" : undefined}
+            >
+              Inicio
+            </Link>
             {navMenus.map((menu) => (
               <NavMenu key={menu.id} menu={menu} />
             ))}

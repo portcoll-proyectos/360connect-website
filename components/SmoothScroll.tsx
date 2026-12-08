@@ -38,7 +38,10 @@ function onAnchorClick(event: MouseEvent) {
   if (!href) return;
 
   let hash: string | null = null;
-  if (href.startsWith("#")) {
+  /* El logo y «Inicio» en el propio inicio: volver arriba, siempre. */
+  if (href === "/" && window.location.pathname === "/") {
+    hash = "#";
+  } else if (href.startsWith("#")) {
     hash = href;
   } else if (href.startsWith("/#") && window.location.pathname === "/") {
     hash = href.slice(1);
@@ -56,7 +59,8 @@ function onAnchorClick(event: MouseEvent) {
   }
 
   event.preventDefault();
-  window.history.pushState(null, "", hash === "#" ? "/" : hash);
+  if (hash === "#") window.history.replaceState(null, "", "/");
+  else window.history.pushState(null, "", hash);
 
   /* Un cuadro después: si el clic vino del menú móvil, el menú ya se cerró y
      el desplazamiento suave vuelve a estar activo. */

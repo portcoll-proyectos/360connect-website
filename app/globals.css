@@ -424,11 +424,12 @@ select {
 .header-nav {
   display: none;
   align-items: center;
-  gap: 30px;
+  gap: clamp(16px, 2.2vw, 30px);
 }
 
 .header-nav-link {
   position: relative;
+  white-space: nowrap;
   font-size: 14.5px;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.76);
