@@ -16,3 +16,5 @@ next-env.d.ts
 # Producción de videos: dependencias y renders
 videos/node_modules/
 videos/out/
+videos/remotion/node_modules/
+videos/remotion/salida/

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>360 Connect · Gestión 2026 y Planificación 2027</title>
+<title>360 Connect · Gestión 2026, Planificación y Plan de negocios 2027</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -24,48 +24,49 @@ html,body{height:100%;overflow:hidden;background:#0b1230;font-family:Poppins,sys
 .nav-btn:hover:not(:disabled){background:var(--teal)}
 .nav-btn:disabled{opacity:.3}
 .counter{color:#fff;font-weight:600;font-size:14px;min-width:64px;text-align:center}
-.dots{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;max-width:46vw}
-.dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);border:0;cursor:pointer}
+.dots{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;max-width:46vw}
+.dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.35);border:0;cursor:pointer}
 .dot.on{background:var(--green)}
 .menu{position:fixed;inset:0;background:rgba(11,18,48,.96);z-index:60;display:none;align-items:center;justify-content:center}
 .menu.open{display:flex}
-.menu ul{list-style:none;width:min(560px,90vw);max-height:80vh;overflow:auto}
+.menu ul{list-style:none;width:min(580px,90vw);max-height:80vh;overflow:auto}
 .menu li.sec{color:var(--teal2);font-size:11px;font-weight:700;letter-spacing:.15em;padding:10px 4px 2px;text-transform:uppercase}
-.menu li button{width:100%;text-align:left;padding:10px 16px;margin:4px 0;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:#fff;font:600 14px Poppins,sans-serif;cursor:pointer;display:flex;gap:12px}
+.menu li button{width:100%;text-align:left;padding:9px 16px;margin:3px 0;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:#fff;font:600 13px Poppins,sans-serif;cursor:pointer;display:flex;gap:12px}
 .menu li button:hover{background:rgba(29,155,119,.3)}
 .menu .n{color:var(--green);min-width:24px}
 .menu-close{position:absolute;top:14px;right:20px;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
 .cover{position:absolute;inset:0;background:linear-gradient(120deg,#0f6e62,var(--teal) 35%,#0b4f8a 70%,var(--navy))}
-.cover-t{position:relative;color:#fff}
+.cover-t{position:relative;color:#fff;margin:auto 0}
 .cover-t small{display:block;font-size:13px;letter-spacing:.3em;opacity:.8;margin-bottom:16px}
 .cover-t h1{font-weight:800;font-size:clamp(42px,7vw,88px);line-height:1}
 .cover-t h1 span{color:#9ff0d3}
 .cover-t p{margin-top:20px;font-size:17px;opacity:.9}
-.divider{position:absolute;inset:0;background:linear-gradient(135deg,var(--navy),#0a1a4d);color:#fff;text-align:center;align-items:center}
+.divider{position:absolute;inset:0;background:linear-gradient(135deg,var(--navy),#0a1a4d);color:#fff;text-align:center;display:none;align-items:center;justify-content:center;padding:0 6vw}
+.divider.active{display:flex}
 .divider .num{font-size:15px;letter-spacing:.3em;color:var(--green);font-weight:700}
-.divider h2{font-weight:800;font-size:clamp(38px,6.5vw,80px);line-height:1.05;margin-top:10px}
+.divider h2{font-weight:800;font-size:clamp(36px,6vw,78px);line-height:1.05;margin-top:10px}
 .divider p{margin-top:14px;opacity:.75}
 .bar-line{width:120px;height:4px;background:var(--teal);margin:24px auto 0}
 .content{position:absolute;inset:0;background:var(--bg);overflow:auto;padding:76px 6vw 96px;display:none;align-items:flex-start;justify-content:center}
-.content.active{display:flex}
-.content .inner{margin:auto}
+.content.active{display:flex;animation:in .35s ease}
 .header{background:var(--navy2);color:#fff;padding:16px 26px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;gap:10px;flex-wrap:wrap}
 .header h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
 .tag{font-size:12px;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px}
 .title-line{font-weight:800;font-size:clamp(22px,3vw,32px);color:var(--navy);margin-bottom:6px}
 .title-line em{font-style:normal;color:var(--teal)}
-.sub{color:var(--muted);font-size:14px;margin-bottom:22px}
-.card{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+.card{background:#fff;border-radius:14px;padding:18px;border:1px solid var(--line)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .gk{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
-@media(max-width:900px){.g4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.g2,.g3,.g4,.gk{grid-template-columns:1fr}.content{padding-left:4vw;padding-right:4vw}}
-.kpi{background:#fff;border-radius:14px;padding:18px 20px;border:1px solid var(--line);border-left:5px solid var(--teal)}
+.gk4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+@media(max-width:900px){.g4,.gk4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.g2,.g3,.g4,.gk,.gk4{grid-template-columns:1fr}.content{padding-left:4vw;padding-right:4vw}}
+.kpi{background:#fff;border-radius:14px;padding:16px 18px;border:1px solid var(--line);border-left:5px solid var(--teal)}
 .kpi .label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
-.kpi .value{font-weight:800;font-size:28px;color:var(--navy);margin-top:4px}
-.kpi .delta{font-size:12.5px;font-weight:600;margin-top:4px}
+.kpi .value{font-weight:800;font-size:26px;color:var(--navy);margin-top:4px}
+.kpi .delta{font-size:12px;font-weight:600;margin-top:4px}
 .up{color:var(--green)}.down{color:var(--red)}
 .tabs{display:inline-flex;background:#e6ebf2;border-radius:10px;padding:4px;margin-bottom:14px}
 .tabs button{border:0;background:none;padding:7px 16px;border-radius:8px;font:600 13px Poppins,sans-serif;color:var(--muted);cursor:pointer}
@@ -74,17 +75,18 @@ html,body{height:100%;overflow:hidden;background:#0b1230;font-family:Poppins,sys
 .tw{overflow-x:auto;background:#fff;border-radius:12px;border:1px solid var(--line)}
 table.data{width:100%;border-collapse:collapse;font-size:13px}
 table.data th{background:var(--navy);color:#fff;font-weight:600;font-size:11px;text-align:right;padding:9px 10px;white-space:nowrap}
-table.data th:first-child,table.data td:first-child,table.data th.t{text-align:left}
+table.data th:first-child,table.data td:first-child,table.data th.t,table.data td.t{text-align:left}
 table.data td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-table.data td.t{text-align:left;white-space:normal;line-height:1.4}
+table.data td.t{white-space:normal;line-height:1.4}
 table.data tr.tot td{font-weight:700;background:#f0f4fa;color:var(--navy)}
 table.data tr.hdr td{background:#dbe7f4;font-weight:700;color:var(--navy)}
 table.data tr.sel td{background:#eaf7f2;font-weight:700}
 table.data tr.clk{cursor:pointer}
+table.data tr.note td{font-size:11.5px;color:var(--muted);white-space:normal;text-align:left;font-style:italic}
 .neg{color:var(--red);font-weight:600}.pos{color:var(--green);font-weight:600}
 .pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:11px;font-weight:700;color:#fff}
 .pill.red{background:var(--red)}.pill.amber{background:var(--amber)}.pill.green{background:var(--green)}
-.hitos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hitos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 @media(max-width:900px){.hitos{grid-template-columns:1fr}}
 .hito{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:pointer}
 .hito-h{background:var(--navy);color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -97,19 +99,18 @@ table.data tr.clk{cursor:pointer}
 .hito ul,.sq ul{list-style:none;display:grid;gap:7px}
 .hito li,.sq li{font-size:13px;line-height:1.45;padding-left:14px;position:relative}
 .hito li::before,.sq li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--teal)}
-.hito.c ul,.sq.c ul{display:none}
-.hint-t{font-size:11px;color:var(--teal);font-weight:600;padding:0 14px 12px}
-.sq{background:#fff;border-radius:14px;padding:18px;border:1px solid var(--line);cursor:pointer}
+.hito.c ul{display:none}
+.sq{background:#fff;border-radius:14px;padding:16px;border:1px solid var(--line)}
 .sq h4{font-size:12px;color:var(--navy);text-transform:uppercase;letter-spacing:.05em;font-weight:700;margin-bottom:8px}
 .sq .lbl{font-size:11.5px;color:var(--muted);margin-bottom:4px}
 .sq .big{font-weight:800;font-size:24px;color:var(--navy)}
-.sq.ok{border-top:4px solid var(--green)}.sq.wa{border-top:4px solid var(--amber)}.sq.ko{border-top:4px solid var(--red)}.sq.nt{border-top:4px solid var(--teal)}.sq.nv{border-top:4px solid var(--navy)}
 .sq p{font-size:13px;color:var(--muted);line-height:1.5}
-.quote{background:#fff;border-left:4px solid var(--teal);padding:16px 20px;border-radius:0 12px 12px 0;color:var(--navy);font-style:italic;font-size:16px;line-height:1.5;border:1px solid var(--line);border-left:4px solid var(--teal)}
+.sq.ok{border-top:4px solid var(--green)}.sq.wa{border-top:4px solid var(--amber)}.sq.ko{border-top:4px solid var(--red)}.sq.nt{border-top:4px solid var(--teal)}.sq.nv{border-top:4px solid var(--navy)}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);padding:16px 20px;border-radius:0 12px 12px 0;color:var(--navy);font-style:italic;font-size:16px;line-height:1.5}
 .quote small{display:block;font-style:normal;font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media(max-width:800px){.flow{grid-template-columns:1fr 1fr}}
-.flow .st{background:#fff;padding:18px;border-radius:12px;border:1px solid var(--line);border-top:4px solid var(--teal)}
+.flow .st{background:#fff;padding:16px;border-radius:12px;border:1px solid var(--line);border-top:4px solid var(--teal)}
 .flow .st .s{font-size:11px;font-weight:700;color:var(--green);letter-spacing:.08em}
 .flow .st h4{font-size:15px;color:var(--navy);margin:6px 0;font-weight:700}
 .flow .st .t{font-size:12px;color:var(--teal);font-weight:600;margin-bottom:6px}
@@ -118,10 +119,15 @@ table.data tr.clk{cursor:pointer}
 .sr .b{height:10px;background:#e6ebf2;border-radius:99px;overflow:hidden}
 .sr .b span{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--green));width:var(--w)}
 .sr .n{font-weight:800;color:var(--navy);text-align:right}
-.sr .s{grid-column:1/-1;font-size:12px;color:var(--muted);margin-top:-4px}
-@media(max-width:600px){.sr{grid-template-columns:1fr 40px}.sr .b{grid-column:1/-1}}
+.step{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.step .k{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step b{color:var(--navy);font-size:14px}
+.step p{font-size:12.5px;color:var(--muted);margin-top:2px}
+.bul{list-style:none;display:grid;gap:8px;margin-top:12px}
+.bul li{font-size:13.5px;line-height:1.5;padding-left:16px;position:relative}
+.bul li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:50%;background:var(--teal)}
 .lnk{color:var(--navy);font-weight:600;text-decoration:none}
-.hint{position:fixed;bottom:76px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:6px 12px;border-radius:99px;display:none;z-index:30}
+.hint{position:fixed;bottom:70px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:6px 12px;border-radius:99px;display:none;z-index:30}
 .hint.show{display:block}
 @media(max-width:600px){.counter{display:none}.dots{max-width:70vw}.cw{height:260px}}
 </style>
@@ -130,45 +136,49 @@ table.data tr.clk{cursor:pointer}
 <div class="progress" id="progress"></div>
 <div class="topbar"><div class="brand">360 CONNECT · GESTIÓN 2026 · PLAN 2027</div><button class="menu-btn" id="menuBtn">☰ Índice</button></div>
 <div class="menu" id="menu"><button class="menu-close" id="menuClose" aria-label="Cerrar">×</button><ul id="menuList"></ul></div>
-
 <main id="slides">
 
-<section class="slide active" data-title="Portada"><div class="cover"></div><div class="cover-t" style="position:relative"><small>INFORME DE GESTIÓN</small><h1>GESTIÓN<br><span>360 CONNECT</span></h1><p>Resultados 2026 y planificación 2027</p></div></section>
+<section class="slide active divider" data-title="Portada" style="background:none"><div class="cover" style="position:absolute;inset:0"></div><div class="cover-t" style="position:relative;max-width:900px;width:100%"><small>INFORME DE GESTIÓN</small><h1>GESTIÓN<br><span>360 CONNECT</span></h1><p>Resultados 2026, planificación y plan de negocios 2027</p></div></section>
 
-<section class="slide content" data-title="Contenido" style="display:none"><div class="inner">
+<section class="slide content" data-title="Contenido"><div class="inner">
 <div class="header"><h3>Contenido</h3><span class="tag">Navegación</span></div>
 <div class="g3">
-<div class="card"><h4 class="lnk" style="color:var(--teal);font-size:12px;letter-spacing:.1em;margin-bottom:10px">01 · GESTIÓN 2026</h4><ul style="list-style:none;display:grid;gap:10px">
+<div class="card"><h4 style="color:var(--teal);font-size:12px;letter-spacing:.1em;margin-bottom:10px">01 · GESTIÓN 2026</h4><ul style="list-style:none;display:grid;gap:10px">
 <li><a href="#" data-go="Principales logros" class="lnk">→ Principales logros 2026</a></li>
 <li><a href="#" data-go="Productividad" class="lnk">→ Productividad por línea</a></li>
 <li><a href="#" data-go="Cobranza por cliente" class="lnk">→ Cobranza por cliente</a></li>
 <li><a href="#" data-go="Hitos comercial" class="lnk">→ Hitos: comercial</a></li>
 <li><a href="#" data-go="Hitos tecnología" class="lnk">→ Hitos: tecnología</a></li>
 <li><a href="#" data-go="Hitos gobernanza" class="lnk">→ Hitos: gobernanza</a></li></ul></div>
-<div class="card"><h4 style="color:var(--teal);font-size:12px;letter-spacing:.1em;margin-bottom:10px">02 · OBJETIVOS Y ESTADOS</h4><ul style="list-style:none;display:grid;gap:10px">
+<div class="card"><h4 style="color:var(--teal);font-size:12px;letter-spacing:.1em;margin-bottom:10px">02 · OBJETIVOS Y ESTADOS 2026</h4><ul style="list-style:none;display:grid;gap:10px">
 <li><a href="#" data-go="Objetivos 2026" class="lnk">→ Objetivos estratégicos 2026</a></li>
 <li><a href="#" data-go="Proyectos 2026" class="lnk">→ Proyectos 2026</a></li>
-<li><a href="#" data-go="Estado de resultados" class="lnk">→ Estados de resultados acumulado</a></li></ul></div>
+<li><a href="#" data-go="Estado de resultados" class="lnk">→ Estados de resultados acumulado</a></li></ul>
+<h4 style="color:var(--teal);font-size:12px;letter-spacing:.1em;margin:16px 0 10px">05 · PRESUPUESTO 2027</h4><ul style="list-style:none;display:grid;gap:10px">
+<li><a href="#" data-go="Presupuesto 2027" class="lnk">→ Balance y estado de resultados</a></li></ul></div>
 <div class="card"><h4 style="color:var(--teal);font-size:12px;letter-spacing:.1em;margin-bottom:10px">03 · PLANIFICACIÓN 2027</h4><ul style="list-style:none;display:grid;gap:10px">
 <li><a href="#" data-go="Modelo de negocio" class="lnk">→ Modelo de negocio</a></li>
 <li><a href="#" data-go="Direccionamiento" class="lnk">→ Direccionamiento estratégico</a></li>
 <li><a href="#" data-go="PESTEL" class="lnk">→ PESTEL y Porter</a></li>
 <li><a href="#" data-go="FODA" class="lnk">→ FODA 2027</a></li>
 <li><a href="#" data-go="CMI 2027" class="lnk">→ Cuadro de Mando Integral</a></li>
-<li><a href="#" data-go="Plan comercial" class="lnk">→ Plan comercial 2027</a></li></ul></div>
+<li><a href="#" data-go="Plan comercial" class="lnk">→ Plan comercial 2027</a></li></ul>
+<h4 style="color:var(--teal);font-size:12px;letter-spacing:.1em;margin:16px 0 10px">04 · PLAN DE NEGOCIOS 2027</h4><ul style="list-style:none;display:grid;gap:10px">
+<li><a href="#" data-go="Resumen ejecutivo" class="lnk">→ Resumen ejecutivo y escenarios</a></li>
+<li><a href="#" data-go="Ingresos 2026-2028" class="lnk">→ Ingresos y estado de resultados</a></li></ul></div>
 </div></div></section>
 
-<section class="slide divider" data-title="Gestión 2026" style="display:none"><div class="inner" style="max-width:none"><div class="num">01</div><h2>GESTIÓN<br>2026</h2><div class="bar-line"></div></div></section>
-<section class="slide divider" data-title="Principales logros" style="display:none"><div class="inner" style="max-width:none"><div class="num">02</div><h2>PRINCIPALES<br>LOGROS 2026</h2><div class="bar-line"></div></div></section>
+<section class="slide divider" data-title="Gestión 2026"><div><div class="num">01</div><h2>GESTIÓN<br>2026</h2><div class="bar-line"></div></div></section>
+<section class="slide divider" data-title="Principales logros"><div><div class="num">02</div><h2>PRINCIPALES<br>LOGROS 2026</h2><div class="bar-line"></div></div></section>
 
-<section class="slide content" data-title="Productividad" style="display:none"><div class="inner">
+<section class="slide content" data-title="Productividad"><div class="inner">
 <div class="header"><h3>Productividad</h3><span class="tag">Por línea de negocio</span></div>
 <div class="title-line">Cobranza <em>mensual</em></div><p class="sub">Total gestionado por mes, 2025 vs 2026 (ene–oct).</p>
 <div class="gk" id="cobK"></div>
 <div class="card"><div class="tabs" id="cobTabs"><button class="on" data-m="bar">Barras</button><button data-m="line">Tendencia</button></div><div class="cw"><canvas id="cobChart"></canvas></div></div>
 </div></section>
 
-<section class="slide content" data-title="Servicios" style="display:none"><div class="inner">
+<section class="slide content" data-title="Servicios"><div class="inner">
 <div class="header"><h3>Productividad</h3><span class="tag">Por línea de negocio</span></div>
 <div class="title-line">Servicios <em>2025 vs 2026</em></div><p class="sub">Haga clic en una fila para resaltar el servicio.</p>
 <div class="gk" id="svcK"></div>
@@ -176,108 +186,82 @@ table.data tr.clk{cursor:pointer}
 <div class="tw"><table class="data" id="svcT"><thead><tr><th>Servicio</th><th>2025</th><th>2026</th><th>Var.</th></tr></thead><tbody></tbody></table></div></div>
 </div></section>
 
-<section class="slide content" data-title="Cobranza por cliente" style="display:none"><div class="inner">
+<section class="slide content" data-title="Cobranza por cliente"><div class="inner">
 <div class="header"><h3>Productividad</h3><span class="tag">Cobranza por cliente</span></div>
 <div class="title-line">Cobranza por <em>cliente</em></div><p class="sub">Montos gestionados por cliente, 2024 a 2026.</p>
 <div class="tw"><table class="data" id="cliT"><thead><tr><th>Año</th><th>Globalplan</th><th>Portcoll</th><th>Banco del Austro</th><th>Recacsur</th><th>Total</th></tr></thead><tbody></tbody></table></div>
 <div class="card" style="margin-top:18px"><div class="cw" style="height:260px"><canvas id="cliChart"></canvas></div></div>
 </div></section>
 
-<section class="slide content" data-title="Hitos comercial" style="display:none"><div class="inner">
+<section class="slide content" data-title="Hitos comercial"><div class="inner">
 <div class="header"><h3>Hitos 2026</h3><span class="tag">Comercial</span></div>
-<div class="title-line">IA + CX + <em>Integraciones TI</em></div><p class="sub">Pulse una tarjeta para ver el detalle de los hitos.</p>
+<div class="title-line">IA + CX + <em>Integraciones TI</em></div><p class="sub">Pulse una tarjeta para ver el detalle.</p>
 <div class="hitos">
-<div class="hito c"><div class="hito-h"><h4>Agente virtual</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Gestión Hyundai</li><li>Gestión Quito Motors</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Renovaciones</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Cumplimiento de forecast en gestión de renovación Acosaustro</li><li>Integración con SISE y oficina virtual Seguros Unidos</li><li>Renovaciones Acosaustro</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Plan CX</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Fase 1: Diseño</li><li>Fase 2: Implementación</li><li>Fase 3: Análisis</li><li>Fase 4: Retroalimentación</li></ul></div><div class="hint-t"></div></div>
+<div class="hito c"><div class="hito-h"><h4>Agente virtual</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Gestión Hyundai</li><li>Gestión Quito Motors</li></ul></div></div>
+<div class="hito c"><div class="hito-h"><h4>Renovaciones</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Cumplimiento de forecast en gestión de renovación Acosaustro y Seguros Unidos</li><li>Integración con SISE y oficina virtual Seguros Unidos</li></ul></div></div>
+<div class="hito c"><div class="hito-h"><h4>Plan CX</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Fase 1: Diseño</li><li>Fase 2: Implementación</li><li>Fase 3: Análisis</li><li>Fase 4: Retroalimentación</li></ul></div></div>
 </div></div></section>
 
-<section class="slide content" data-title="Hitos portafolio" style="display:none"><div class="inner">
+<section class="slide content" data-title="Hitos diseño"><div class="inner">
 <div class="header"><h3>Hitos 2026</h3><span class="tag">Comercial</span></div>
-<div class="title-line">Portafolio, tarifario y <em>segmentación</em></div><p class="sub">Pulse una tarjeta para ver el detalle de los hitos.</p>
+<div class="title-line">Diseño + <em>IA</em></div><p class="sub">Pulse una tarjeta para ver el detalle.</p>
 <div class="g2">
-<div class="hito c"><div class="hito-h"><h4>Portafolio y tarifario</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Portafolio comercial de servicios y cobranzas</li><li>Tarifario</li><li>Fideicomiso Fideredi</li><li>Gestión BDA productiva y Recacsur</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Segmentación de mercado</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Definición de clientes potenciales, mercado CEE 2026–2027</li><li>Identificación de nichos rentables según ingresos</li></ul></div><div class="hint-t"></div></div>
+<div class="hito c"><div class="hito-h"><h4>Intelligence Experience Center</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Definición de oferta y escalamiento comercial</li></ul></div></div>
+<div class="hito c"><div class="hito-h"><h4>Rebranding</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Enfoque en omnicanalidad y visión global, generando una conexión completa para la gestión de cobranzas</li></ul></div></div>
 </div></div></section>
 
-<section class="slide content" data-title="Hitos diseño" style="display:none"><div class="inner">
-<div class="header"><h3>Hitos 2026</h3><span class="tag">Comercial</span></div>
-<div class="title-line">Diseño + <em>IA</em></div><p class="sub">Pulse una tarjeta para ver el detalle de los hitos.</p>
-<div class="g2">
-<div class="hito c"><div class="hito-h"><h4>Intelligence Experience Center</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Definición de oferta y escalamiento comercial</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Rebranding</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Enfoque en omnicanalidad y visión global, generando una conexión completa para la gestión de cobranzas</li></ul></div><div class="hint-t"></div></div>
-</div></div></section>
-
-<section class="slide content" data-title="Hitos tecnología" style="display:none"><div class="inner">
+<section class="slide content" data-title="Hitos tecnología"><div class="inner">
 <div class="header"><h3>Hitos 2026</h3><span class="tag">Tecnología</span></div>
-<div class="title-line">Administración del <em>negocio</em></div><p class="sub">Pulse una tarjeta para ver el detalle de los hitos.</p>
+<div class="title-line">Administración del <em>negocio</em></div><p class="sub">Pulse una tarjeta para ver el detalle.</p>
 <div class="hitos">
-<div class="hito c"><div class="hito-h"><h4>IA</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Affila, agente virtual KIA servicios</li><li>Jelou, agente virtual ventas</li><li>Link Design, agente virtual servicios</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Plataforma</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Plataforma de servicios Call Center</li><li>Migración a plataforma FullCredit – Contabilidad</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Sistemas</h4><span class="pct w">95%</span></div><div class="hito-b"><div class="pb"><span style="--w:95%"></span></div><ul><li>Sistema SYSRO</li><li>Compliance</li><li>Privacy Driver</li><li>Ethical Hacking</li></ul></div><div class="hint-t"></div></div>
+<div class="hito c"><div class="hito-h"><h4>IA</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Affila, agente virtual KIA servicios</li><li>Jelou, agente virtual ventas</li><li>Link Design, agente virtual servicios</li></ul></div></div>
+<div class="hito c"><div class="hito-h"><h4>Plataforma</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Plataforma de servicios Call Center</li><li>Migración a plataforma FullCredit – Contabilidad</li></ul></div></div>
+<div class="hito c"><div class="hito-h"><h4>Sistemas</h4><span class="pct w">95%</span></div><div class="hito-b"><div class="pb"><span style="--w:95%"></span></div><ul><li>Sistema SYSRO</li><li>Compliance</li><li>Privacy Driver</li><li>Ethical Hacking</li></ul></div></div>
 </div></div></section>
 
-<section class="slide content" data-title="Hitos gobernanza" style="display:none"><div class="inner">
+<section class="slide content" data-title="Hitos gobernanza"><div class="inner">
 <div class="header"><h3>Hitos 2026</h3><span class="tag">Gobernanza</span></div>
-<div class="title-line">Riesgos + cumplimiento + <em>cultura + PDP</em></div><p class="sub">Pulse una tarjeta para ver el detalle de los hitos.</p>
+<div class="title-line">Riesgos + cumplimiento + <em>cultura + PDP</em></div><p class="sub">Pulse una tarjeta para ver el detalle.</p>
 <div class="hitos">
-<div class="hito c"><div class="hito-h"><h4>Implementación riesgos</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Inicio de implementación de lavado de activos y riesgo operativo</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Privacy Driver</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Protección de datos personales</li><li>Cumplimiento normativo en políticas, manuales y procedimientos</li></ul></div><div class="hint-t"></div></div>
-<div class="hito c"><div class="hito-h"><h4>Cultura organizacional</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Lanzamiento de la Etapa 1 de la Escuela de Servicios y Cobranzas</li><li>Calificación de Servicios Auxiliares Financieros – Cobranza</li></ul></div><div class="hint-t"></div></div>
+<div class="hito c"><div class="hito-h"><h4>Implementación riesgos</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Inicio de implementación de lavado de activos y riesgo operativo</li></ul></div></div>
+<div class="hito c"><div class="hito-h"><h4>Privacy Driver</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Protección de datos personales</li><li>Cumplimiento normativo en políticas, manuales y procedimientos</li></ul></div></div>
+<div class="hito c"><div class="hito-h"><h4>Cultura organizacional</h4><span class="pct">100%</span></div><div class="hito-b"><div class="pb"><span style="--w:100%"></span></div><ul><li>Lanzamiento de la Etapa 1 de la Escuela de Servicios y Cobranzas</li><li>Calificación de Servicios Auxiliares Financieros – Cobranza</li></ul></div></div>
 </div></div></section>
 
-<section class="slide divider" data-title="Objetivos 2026" style="display:none"><div class="inner" style="max-width:none"><div class="num">03</div><h2>OBJETIVOS, INDICADORES<br>Y PROYECTOS 2026</h2><div class="bar-line"></div></div></section>
+<section class="slide divider" data-title="Objetivos 2026"><div><div class="num">03</div><h2>OBJETIVOS, INDICADORES<br>Y PROYECTOS 2026</h2><div class="bar-line"></div></div></section>
 
-<section class="slide content" data-title="Objetivos 2026" style="display:none"><div class="inner">
+<section class="slide content" data-title="Objetivos 2026"><div class="inner">
 <div class="header"><h3>Objetivos estratégicos 2026</h3><span class="tag">Corte diciembre</span></div>
 <div class="title-line">Metas y <em>proyección de cierre</em></div>
-<div class="tw"><table class="data"><thead><tr><th>Perspectiva</th><th class="t">Objetivo estratégico</th><th>Meta 2026</th><th>Proyección cierre</th><th>Corte julio</th></tr></thead><tbody>
-<tr><td>Financiera</td><td class="t">Afianzar la sostenibilidad financiera con un ROE superior al 10 % durante 2026–2030</td><td>ROE &gt;10%<br>Utilidad / ingresos 14,2%</td><td>ROE &gt;10%<br>Utilidad / ingresos 14,2%</td><td>—</td></tr>
-<tr><td>Clientes</td><td class="t">Brindar soluciones al 60% de la CEE en 2026–2027, expandirnos al mercado financiero y asegurador, e implementar CX con NPS superior a 8 antes de 2027</td><td>Part. empresas CEE 20%<br>NPS 8 puntos</td><td>Part. empresas CEE 20%<br>NPS 8 puntos</td><td>Medición anual pendiente</td></tr>
-<tr><td>Procesos internos</td><td class="t">Implementar el core del negocio con IA que consolide procesos, estandarice KPI y genere dashboards estratégicos en 2026–2027</td><td>Dashboards estratégicos 80%</td><td>Dashboards estratégicos 80%</td><td>Medición anual pendiente</td></tr>
-<tr><td>Crecimiento y aprendizaje</td><td class="t">Alcanzar un índice de madurez organizacional del 75% en 2026–2027 y proyectar 90% hasta 2030</td><td>Madurez organizacional 60,7%</td><td>Madurez organizacional 60,7%</td><td>Medición anual pendiente</td></tr>
+<div class="tw"><table class="data"><thead><tr><th>Perspectiva</th><th class="t">Objetivo estratégico</th><th>Meta 2026</th><th>Proyección cierre 2026</th><th>Medición</th></tr></thead><tbody>
+<tr><td>Financiera</td><td class="t">Afianzar la sostenibilidad financiera con un ROE superior al 10 % durante el periodo 2026–2030</td><td>ROE: &gt;10%<br>% Ut / Ing totales: 14,2%</td><td>ROE: &gt;10%<br>% Ut / Ing totales: 14,2%</td><td class="t">Pendiente medición anual</td></tr>
+<tr><td>Clientes</td><td class="t">Brindar soluciones financieras y de servicios al 60 % de la CEE durante 2026–2027, expandirnos al mercado financiero y asegurador, e implementar CX con NPS superior a 8 (escala 1–10) antes de 2027</td><td>Part. empresas CEE: 20%<br>NPS: 8 puntos</td><td>Part. empresas CEE: 20%<br>NPS: 8 puntos</td><td class="t">Pendiente medición anual</td></tr>
+<tr><td>Procesos internos</td><td class="t">Implementar el core del negocio con IA que consolide procesos, estandarice KPI y genere dashboards estratégicos en 2026–2027</td><td>Dashboards estratégicos realizados: 80%</td><td>Dashboards estratégicos realizados: 80%</td><td class="t">Pendiente medición anual</td></tr>
+<tr><td>Crecimiento y aprendizaje</td><td class="t">Alcanzar un índice de madurez organizacional del 75 % durante 2026–2027, y proyectar 90 % hasta 2030</td><td>Índice de madurez organizacional: 60,7%</td><td>Índice de madurez organizacional: 60,7%</td><td class="t">Pendiente medición anual</td></tr>
 </tbody></table></div></div></section>
 
-<section class="slide content" data-title="Proyectos 2026" style="display:none"><div class="inner">
+<section class="slide content" data-title="Proyectos 2026"><div class="inner">
 <div class="header"><h3>Proyectos 2026</h3><span class="tag">Acumulado noviembre</span></div>
 <div class="title-line">Avance de <em>proyectos</em></div>
-<p class="sub">En riesgo ≤ 70% · Retrasado 71%–89% · Cumplido 90%–100%.</p>
+<p class="sub">En riesgo ≤ 70% · Retrasado 71%–89% · Cumplido 90%–100% · No iniciado N/A.</p>
 <div class="g3" id="proy"></div>
 </div></section>
 
-<section class="slide divider" data-title="Estado de resultados" style="display:none"><div class="inner" style="max-width:none"><div class="num">04</div><h2>ESTADOS FINANCIEROS<br>E INDICADORES 2026</h2><div class="bar-line"></div></div></section>
+<section class="slide divider" data-title="Estado de resultados"><div><div class="num">04</div><h2>ESTADOS FINANCIEROS<br>E INDICADORES 2026</h2><div class="bar-line"></div></div></section>
 
-<section class="slide content" data-title="Estado de resultados" style="display:none"><div class="inner" style="max-width:1280px">
+<section class="slide content" data-title="Estado de resultados"><div class="inner" style="max-width:1280px">
 <div class="header"><h3>GAIN PHONE</h3><span class="tag">Estados financieros</span></div>
 <div class="title-line">Estados de resultados <em>acumulado</em></div>
 <p class="sub">Evolución acumulada a octubre 2026 frente a octubre 2025 y al presupuesto.</p>
 <div class="gk" id="erK"></div>
-<div class="tw" style="margin-bottom:18px"><table class="data" id="erT">
-<thead>
-<tr><th>Concepto</th><th>Oct-26</th><th>%</th><th>Oct-25</th><th>%</th><th>Variación</th><th>%</th><th>Pres. Oct-26</th><th>%</th><th>Variación</th><th>Cumplimiento</th></tr>
-</thead><tbody></tbody></table></div>
-<div class="card"><div class="cw" style="height:260px"><canvas id="erChart"></canvas></div></div>
+<div class="tw" style="margin-bottom:18px"><table class="data" id="erT"></table></div>
+<div class="card"><div class="cw" style="height:240px"><canvas id="erChart"></canvas></div></div>
 </div></section>
+<section class="slide divider" data-title="Planificación 2027"><div><div class="num">05</div><h2>PLANIFICACIÓN<br>2027</h2><div class="bar-line"></div></div></section>
 
-<section class="slide divider" data-title="Modelo de negocio" style="display:none"><div class="inner" style="max-width:none"><div class="num">05</div><h2>PLANIFICACIÓN<br>2027</h2><div class="bar-line"></div></div></section>
-
-<section class="slide content" data-title="Modelo de negocio" style="display:none"><div class="inner">
-<div class="header"><h3>Planificación 2027</h3><span class="tag">Modelo de negocio</span></div>
-<div class="title-line">Modelo de negocio <em>GAINPHONE</em></div><p class="sub">Contact center y gestión de cobranzas.</p>
-<div class="g3">
-<div class="sq nv"><h4>Socios clave</h4><ul><li>Empresas del Grupo, CEE y clúster (alianzas)</li><li>Bancos, cooperativas y financieras</li><li>Proveedores de telefonía, marcador y omnicanalidad</li><li>Proveedores de IA, BI y agentes virtuales</li><li>Burós de crédito y fuentes de contactabilidad</li><li>Estudios jurídicos (cobranza judicial)</li><li>Aliados en ciberseguridad y continuidad</li></ul></div>
-<div class="sq nv"><h4>Actividades clave</h4><ul><li>Cobranza preventiva, temprana y judicial</li><li>Atención inbound / outbound y televenta</li><li>Analítica de recuperación</li><li>Automatización con IA</li><li>Calidad y cumplimiento normativo</li><li>Comités de seguimiento y SLA / KPI</li><li>Autoservicio y agentes virtuales</li></ul></div>
-<div class="sq nv"><h4>Propuesta de valor</h4><ul><li>Cada contacto, una oportunidad de recuperación y de relación duradera</li><li>Recuperación eficiente, ética y trazable</li><li>Soluciones end-to-end: contact center + cobranza + IA</li><li>Escalamiento ágil de campañas</li><li>Experiencia que cuida al cliente final</li><li>Reportería y dashboards en línea</li></ul></div>
-<div class="sq nv"><h4>Recursos clave</h4><ul><li>Capacidad instalada para escalar</li><li>Plataforma tecnológica de cobranza</li><li>Talento: asesores, supervisores, analistas</li><li>Datos, BI e IA</li><li>Ciberseguridad y continuidad (BCP/DRP)</li></ul></div>
-<div class="sq nv"><h4>Canales</h4><ul><li>Llamadas con marcador predictivo e IVR</li><li>WhatsApp, SMS y correo</li><li>Chatbot y agentes virtuales IA</li><li>Links y botones de pago</li><li>Fuerza comercial y alianzas del Grupo</li></ul></div>
-<div class="sq nv"><h4>Segmentos</h4><ul><li>Bancos, cooperativas y financieras</li><li>Retail y comercios con crédito directo</li><li>Telcos, servicios básicos y seguros</li><li>Empresas del Grupo y del clúster</li><li>Empresas que tercerizan su contact center</li><li>Mercados con presencia del Grupo</li></ul></div>
-<div class="sq nv"><h4>Estructura de costos</h4><ul><li>Nómina de asesores y supervisión</li><li>Rotación y capacitación del personal</li><li>Telefonía y canales digitales</li><li>Tecnología, licencias, IA y datos</li><li>Infraestructura física y equipos</li><li>Ciberseguridad, legal y cumplimiento</li></ul></div>
-<div class="sq nv"><h4>Fuentes de ingreso</h4><ul><li>Comisión por éxito sobre monto recuperado</li><li>Tarifa por cuenta gestionada o campaña</li><li>Pago por hora / FTE de contact center</li><li>Servicios digitales: bots y agentes virtuales</li><li>Cargos de cobranza regulados</li><li>Proyectos end-to-end y modelo CX al clúster</li></ul></div>
-</div></div></section>
-
-<section class="slide content" data-title="Direccionamiento" style="display:none"><div class="inner">
+<section class="slide content" data-title="Direccionamiento"><div class="inner">
 <div class="header"><h3>Planificación 2027</h3><span class="tag">Propuesta</span></div>
-<div class="title-line">Direccionamiento <em>estratégico</em></div><p class="sub">Propósito, misión, enfoque y visión propuestos para 2027.</p>
+<div class="title-line">Direccionamiento <em>estratégico 2027</em></div><p class="sub">Propósito, misión, enfoque y visión propuestos.</p>
 <div class="g2">
 <div class="quote">“Generar experiencias que transforman negocios, dejan huella y conexiones que perduran”<small>Propósito</small></div>
 <div class="quote">“Somos el enlace que transforma cada contacto en una oportunidad”<small>Misión</small></div>
@@ -285,21 +269,35 @@ table.data tr.clk{cursor:pointer}
 <div class="quote">“Ser referente en experiencias de comunicación para generar valor sostenible”<small>Visión 2030</small></div>
 </div></div></section>
 
-<section class="slide content" data-title="PESTEL" style="display:none"><div class="inner">
+<section class="slide content" data-title="Modelo de negocio"><div class="inner">
+<div class="header"><h3>Planificación 2027</h3><span class="tag">Modelo de negocio</span></div>
+<div class="title-line">Modelo de negocio <em>GAINPHONE</em></div><p class="sub">Contact center y gestión de cobranzas.</p>
+<div class="g3">
+<div class="sq nv"><h4>Socios clave</h4><ul><li>Empresas del Grupo, CEE y clúster (alianzas)</li><li>Bancos, cooperativas y financieras</li><li>Proveedores de telefonía, marcador y omnicanalidad</li><li>Proveedores de IA, BI y agentes virtuales</li><li>Burós de crédito y fuentes de contactabilidad</li><li>Estudios jurídicos (cobranza judicial)</li><li>Aliados en ciberseguridad y continuidad</li></ul></div>
+<div class="sq nv"><h4>Actividades clave</h4><ul><li>Cobranza preventiva, temprana y judicial</li><li>Atención inbound / outbound y televenta</li><li>Analítica de recuperación</li><li>Automatización con IA</li><li>Calidad y cumplimiento normativo</li><li>Comités de seguimiento, SLA y KPI</li><li>Autoservicio y agentes virtuales</li><li>Asesor humano en casos críticos</li></ul></div>
+<div class="sq nv"><h4>Propuesta de valor</h4><ul><li>Cada contacto, una oportunidad de recuperación y de relación duradera</li><li>Recuperación eficiente, ética y trazable</li><li>Soluciones end-to-end: contact center + cobranza + IA</li><li>Escalamiento ágil de campañas</li><li>Experiencia que cuida la relación con el cliente final</li><li>Reportería y dashboards en línea</li></ul></div>
+<div class="sq nv"><h4>Recursos clave</h4><ul><li>Capacidad instalada para escalar</li><li>Plataforma tecnológica de cobranza</li><li>Talento: asesores, supervisores, analistas</li><li>Datos, BI e IA</li><li>Ciberseguridad y continuidad (BCP/DRP)</li></ul></div>
+<div class="sq nv"><h4>Canales</h4><ul><li>Llamadas con marcador predictivo e IVR</li><li>WhatsApp, SMS y correo</li><li>Chatbot y agentes virtuales IA</li><li>Links y botones de pago</li><li>Fuerza comercial y alianzas del Grupo</li></ul></div>
+<div class="sq nv"><h4>Segmentos</h4><ul><li>Bancos, cooperativas y financieras</li><li>Retail y comercios con crédito directo</li><li>Telcos, servicios básicos y seguros</li><li>Empresas del Grupo y del clúster</li><li>Empresas que tercerizan su contact center</li><li>Mercados con presencia del Grupo</li></ul></div>
+<div class="sq nv"><h4>Estructura de costos</h4><ul><li>Nómina de asesores y supervisión</li><li>Rotación y capacitación del personal</li><li>Telefonía y canales digitales</li><li>Tecnología, licencias, IA y datos</li><li>Infraestructura física y equipos</li><li>Ciberseguridad, legal y cumplimiento</li></ul></div>
+<div class="sq nv"><h4>Fuentes de ingresos</h4><ul><li>Comisión por éxito sobre monto recuperado</li><li>Tarifa por cuenta gestionada o campaña</li><li>Pago por hora / FTE de contact center</li><li>Servicios digitales: bots y agentes virtuales</li><li>Cargos de cobranza regulados</li><li>Proyectos end-to-end y modelo CX al clúster</li></ul></div>
+</div></div></section>
+
+<section class="slide content" data-title="PESTEL"><div class="inner">
 <div class="header"><h3>Planificación 2027</h3><span class="tag">Análisis PESTEL</span></div>
 <div class="title-line">Entorno <em>externo</em></div><p class="sub">Factores políticos, económicos, sociales, tecnológicos, ecológicos y legales.</p>
 <div class="g3">
-<div class="sq nt"><h4>Político</h4><ul><li>Riesgo país y estabilidad fiscal</li><li>Supervisión del sector financiero y de cobranzas</li><li>Políticas públicas para la transformación digital</li><li>Política nacional de regulación responsable de la IA</li></ul></div>
-<div class="sq nt"><h4>Económico</h4><ul><li>Crecimiento del PIB de 2,5% promedio 2027–2030</li><li>Mercado con alta presión sobre precios</li></ul></div>
+<div class="sq nt"><h4>Político</h4><ul><li>Riesgo país y estabilidad fiscal</li><li>Supervisión del sector financiero y de cobranzas</li><li>Políticas públicas para la transformación digital</li><li>Política nacional que regula el uso responsable de la inteligencia artificial</li></ul></div>
+<div class="sq nt"><h4>Económico</h4><ul><li>Crecimiento del PIB de 2,5 % promedio 2027–2030</li><li>Mercado con alta presión sobre precios</li></ul></div>
 <div class="sq nt"><h4>Social</h4><ul><li>Sobreendeudamiento de hogares y cultura de pago afectan la recuperación</li><li>Diferencias económicas entre zonas urbanas y rurales</li><li>Demanda de experiencias digitales ágiles y personalizadas</li></ul></div>
-<div class="sq nt"><h4>Tecnológico</h4><ul><li>Bots, agentes virtuales y automatización reducen tiempos y costos</li><li>IA en expansión y regulada</li><li>Crecimiento de soluciones cloud, analítica e integración</li><li>Ciberataques, fraude y vulnerabilidades digitales</li></ul></div>
-<div class="sq nt"><h4>Ecológico</h4><ul><li>Cambio climático y El Niño deterioran la capacidad de pago</li><li>Estiajes y cortes de energía: plan de continuidad y respaldo eléctrico</li></ul></div>
-<div class="sq nt"><h4>Legal</h4><ul><li>COMF y normativa de la SB / SEPS</li><li>LOPDP y su reglamento</li><li>Ley de Defensa del Consumidor: límites a la cobranza</li><li>Regulación UAFE contra el lavado de activos</li><li>Leyes de transformación digital y de ciberseguridad</li></ul></div>
+<div class="sq nt"><h4>Tecnológico</h4><ul><li>Bots, agentes virtuales y automatización reducen tiempos y costos</li><li>IA en expansión y regulada; hacking ético habilitado</li><li>Crecimiento de soluciones cloud, analítica e integración</li><li>Ciberataques, fraude y vulnerabilidades digitales</li></ul></div>
+<div class="sq nt"><h4>Ecológico</h4><ul><li>Cambio climático y fenómeno de El Niño deterioran la capacidad de pago en zonas afectadas</li><li>Estiajes y cortes de energía: plan de continuidad, respaldo eléctrico y nube</li></ul></div>
+<div class="sq nt"><h4>Legal</h4><ul><li>COMF y normativa de la SB / SEPS</li><li>LOPDP y su reglamento</li><li>Ley de Defensa del Consumidor: límites a la cobranza y prohibición de contactar a terceros</li><li>Regulación UAFE para prevenir el lavado de activos</li><li>Leyes de transformación digital y de ciberseguridad</li></ul></div>
 </div></div></section>
 
-<section class="slide content" data-title="Porter" style="display:none"><div class="inner">
+<section class="slide content" data-title="Porter"><div class="inner">
 <div class="header"><h3>Planificación 2027</h3><span class="tag">Análisis Porter</span></div>
-<div class="title-line">Cinco fuerzas <em>competitivas</em></div><p class="sub">Análisis de las cinco fuerzas del sector.</p>
+<div class="title-line">Cinco fuerzas <em>competitivas</em></div><p class="sub">Análisis del sector de contact center y cobranza.</p>
 <div class="g3">
 <div class="sq wa"><h4>Poder de proveedores</h4><div class="lbl">Tecnológicos y legales</div><ul><li>Proveedores tecnológicos (LinkDesign) son críticos; el leasing transfiere la propiedad del sistema, pero persiste la dependencia operativa</li><li>Proveedores legales manejan parte del proceso judicial</li><li>La gestión judicial depende de tiempos y criterios de los jueces</li></ul></div>
 <div class="sq ko"><h4>Poder de clientes</h4><div class="lbl">Alto</div><ul><li>Comparan proveedores y piden cotizaciones, presionando el precio</li><li>El cliente que fondea la cartera (bancos) tiene alto poder para fijar márgenes</li><li>Pueden cambiar de proveedor con facilidad</li></ul></div>
@@ -308,33 +306,33 @@ table.data tr.clk{cursor:pointer}
 <div class="sq ko"><h4>Sustitutos</h4><div class="lbl">Creciente</div><ul><li>La IA en cobranza (bots, automatización, machine learning) es una amenaza real</li><li>Empresas podrían internalizar procesos con bots 24/7</li><li>La gestión preventiva digital desplaza fuerza operativa humana</li></ul></div>
 </div></div></section>
 
-<section class="slide content" data-title="FODA" style="display:none"><div class="inner">
+<section class="slide content" data-title="FODA"><div class="inner">
 <div class="header"><h3>Planificación 2027</h3><span class="tag">FODA</span></div>
 <div class="title-line">Análisis <em>FODA 2027</em></div><p class="sub">Propuesta para validar con la gerencia.</p>
 <div class="g2">
-<div class="sq ok"><h4>Fortalezas</h4><ul style="list-style:none;display:grid;gap:6px"><li>F1: Capacidad instalada para escalar</li><li>F2: Plataforma tecnológica para cobranza</li></ul></div>
-<div class="sq nt"><h4>Oportunidades</h4><ul style="list-style:none;display:grid;gap:6px"><li>O1: Demanda de servicios de contact center</li><li>O2: Integración operativa para soluciones end-to-end</li><li>O3: Demanda de cobranzas por el crecimiento de la morosidad</li><li>O4: Alianzas estratégicas con CEE y clúster</li><li>O5: Modelo de soluciones de IA</li><li>O6: Modelo de gobernanza</li></ul></div>
-<div class="sq wa"><h4>Debilidades</h4><ul style="list-style:none;display:grid;gap:6px"><li>D1: Fuerza comercial por fortalecer</li><li>D2: Modelo financiero y por procesos por fortalecer</li><li>D3: Modelo de experiencia al cliente en desarrollo</li><li>D4: Débil posicionamiento de imagen y marca</li><li>D5: Infraestructura física por mejorar</li></ul></div>
-<div class="sq ko"><h4>Amenazas</h4><ul style="list-style:none;display:grid;gap:6px"><li>A1: Incremento de competidores</li><li>A2: Rotación laboral en la industria</li><li>A3: Ataques cibernéticos</li><li>A4: Regulación en protección de datos, defensa del consumidor y cobranzas</li></ul></div>
+<div class="sq ok"><h4>Fortalezas</h4><ul><li>F1: Capacidad instalada para escalar</li><li>F2: Plataforma tecnológica para cobranza</li></ul></div>
+<div class="sq nt"><h4>Oportunidades</h4><ul><li>O1: Demanda de servicios de contact center</li><li>O2: Integración operativa para soluciones end-to-end</li><li>O3: Demanda de cobranzas por el crecimiento de la morosidad y cartera improductiva</li><li>O4: Alianzas estratégicas con CEE y clúster</li><li>O5: Modelo de soluciones de IA</li><li>O6: Modelo de gobernanza</li></ul></div>
+<div class="sq wa"><h4>Debilidades</h4><ul><li>D1: Fuerza comercial por fortalecer</li><li>D2: Modelo financiero y por procesos por fortalecer</li><li>D3: Modelo de experiencia al cliente en desarrollo</li><li>D4: Débil posicionamiento de imagen y marca</li><li>D5: Condiciones de infraestructura física por mejorar</li></ul></div>
+<div class="sq ko"><h4>Amenazas</h4><ul><li>A1: Incremento de competidores</li><li>A2: Rotación laboral en la industria</li><li>A3: Ataques cibernéticos</li><li>A4: Regulación en protección de datos, defensa del consumidor y gestión de cobranzas</li></ul></div>
 </div></div></section>
 
-<section class="slide content" data-title="CMI 2027" style="display:none"><div class="inner">
+<section class="slide content" data-title="CMI 2027"><div class="inner">
 <div class="header"><h3>Planificación 2027</h3><span class="tag">Cuadro de Mando Integral</span></div>
 <div class="title-line">CMI <em>2027</em></div><p class="sub">Objetivos, proyectos e indicadores con su meta para 2027.</p>
 <div class="tw"><table class="data"><thead><tr><th>Perspectiva</th><th class="t">Proyecto</th><th class="t">Alcance</th><th class="t">Indicador</th><th>Meta</th><th class="t">Responsable</th></tr></thead><tbody>
-<tr><td>Financiera</td><td class="t">Eficiencia financiera</td><td class="t">Costeo por cliente y tipo de servicio, pisos de rentabilidad y seguimiento mensual del margen</td><td class="t">ROE<br>Margen de rentabilidad por cliente</td><td>&gt;10%<br>Piso mínimo 25%</td><td class="t">Especialista financiero</td></tr>
-<tr><td>Clientes</td><td class="t">Modelo comercial</td><td class="t">Captación de nuevos mandantes, expansión de participación y diversificación sectorial</td><td class="t">N° de clientes nuevos</td><td>&gt;5</td><td class="t">Jefe comercial</td></tr>
-<tr><td>Clientes</td><td class="t">Modelo de experiencia al cliente</td><td class="t">Customer journey, estándares SLA, KPI, gestión de reclamos y modelo para el clúster</td><td class="t">NPS / CSAT</td><td>CSAT ≥85%<br>NPS ≥+40</td><td class="t">Jefe comercial</td></tr>
-<tr><td>Procesos internos</td><td class="t">Implementación tecnológica</td><td class="t">Fase II de automatizaciones 2027</td><td class="t">Implementaciones planificadas</td><td>&gt;90%</td><td class="t">Coordinador de TI</td></tr>
-<tr><td>Procesos internos</td><td class="t">Implementación de agentes virtuales</td><td class="t">Agentes omnicanal (WhatsApp avanzado y voicebots con IA) y transferencia inteligente al asesor humano</td><td class="t">Tasa de autogestión<br>Reducción del costo por contacto</td><td>≥65%<br>≥40% de ahorro</td><td class="t">Coordinador de TI</td></tr>
-<tr><td>Crecimiento y aprendizaje</td><td class="t">Desarrollo integral TH – Fase II</td><td class="t">Perfiles de cargo, KPI, evaluación de desempeño y PDI</td><td class="t">Planes individuales de desarrollo</td><td>≥90%</td><td class="t">TH</td></tr>
+<tr><td>Financiera</td><td class="t">Eficiencia financiera</td><td class="t">Metodología formal de costeo y control mensual del margen</td><td class="t">Margen de rentabilidad por cliente (%)</td><td>Piso mínimo 25</td><td class="t">Especialista financiero</td></tr>
+<tr><td>Clientes</td><td class="t">Modelo comercial</td><td class="t">Propuesta de valor diferenciada y nuevos servicios</td><td class="t">Nº de clientes nuevos</td><td>&gt;5</td><td class="t">Jefe comercial</td></tr>
+<tr><td>Clientes</td><td class="t">Modelo de experiencia al cliente</td><td class="t">Customer journey, estándares de servicio (SLA), KPI, gestión de reclamos y evaluación de modelo para el clúster</td><td class="t">NPS / CSAT</td><td>CSAT ≥85%<br>NPS ≥+40</td><td class="t">Jefe comercial</td></tr>
+<tr><td>Procesos internos</td><td class="t">Implementación tecnológica</td><td class="t">Fase II de automatizaciones tecnológicas</td><td class="t">Implementaciones planificadas</td><td>&gt;90%</td><td class="t">Coordinador de TI</td></tr>
+<tr><td>Procesos internos</td><td class="t">Implementación de agentes virtuales</td><td class="t">Agentes omnicanal (WhatsApp avanzado y voicebots con IA) y transferencia inteligente al asesor humano</td><td class="t">Tasa de autogestión<br>Reducción del costo por contacto</td><td>≥65%<br>≥40 % de ahorro</td><td class="t">Coordinador de TI</td></tr>
+<tr><td>Crecimiento y aprendizaje</td><td class="t">Desarrollo integral TH – Fase II</td><td class="t">Perfiles de cargo, KPI, evaluación de desempeño y PDI</td><td class="t">Planes individuales de desarrollo implementados</td><td>≥90%</td><td class="t">TH</td></tr>
 <tr><td>Crecimiento y aprendizaje</td><td class="t">Transformación de clima y cultura – Fase I</td><td class="t">Diagnóstico de cultura, embajadores y gestión del cambio</td><td class="t">Índice de clima y cultura</td><td>≥80%</td><td class="t">TH</td></tr>
 <tr><td>Crecimiento y aprendizaje</td><td class="t">Plataforma de capacitación y competencias</td><td class="t">Implementación de la plataforma UBITS</td><td class="t">Cumplimiento de implementación</td><td>100%</td><td class="t">TH</td></tr>
 </tbody></table></div></div></section>
 
-<section class="slide divider" data-title="Plan comercial" style="display:none"><div class="inner" style="max-width:none"><div class="num">06</div><h2>PLAN COMERCIAL<br>2027</h2><div class="bar-line"></div></div></section>
+<section class="slide divider" data-title="Plan comercial"><div><div class="num">06</div><h2>PLAN COMERCIAL<br>2027</h2><div class="bar-line"></div></div></section>
 
-<section class="slide content" data-title="Posicionamiento" style="display:none"><div class="inner">
+<section class="slide content" data-title="Posicionamiento"><div class="inner">
 <div class="header"><h3>Plan comercial 2027</h3><span class="tag">Posicionamiento</span></div>
 <div class="title-line">De call center a <em>Intelligence Experience Center</em></div>
 <p class="sub">“Inteligencia y oportunidades en cada contacto. Somos una experiencia 360°.”</p>
@@ -346,25 +344,115 @@ table.data tr.clk{cursor:pointer}
 </div>
 <div class="quote" style="margin-top:18px">“No te vendemos minutos de llamada. Te vendemos un lunes más estratégico y un viernes más tranquilo.”</div>
 </div></section>
+<section class="slide divider" data-title="Plan de negocios 2027"><div><div class="num">07</div><h2>PLAN DE NEGOCIOS<br>2027</h2><p>Escenarios financieros · Anexo 2 y modelo financiero v5 y v6</p><div class="bar-line"></div></div></section>
 
-<section class="slide content" data-title="Segmentación" style="display:none"><div class="inner">
-<div class="header"><h3>Plan comercial 2027</h3><span class="tag">119 empresas objetivo</span></div>
-<div class="title-line">Segmentación <em>sectorial</em></div><p class="sub">Número de empresas objetivo por sector y solución propuesta.</p>
-<div class="card" id="sect"></div>
+<section class="slide content" data-title="Resumen ejecutivo"><div class="inner">
+<div class="header"><h3>Plan de negocios 2027</h3><span class="tag">Resumen ejecutivo</span></div>
+<div class="title-line">El plan supera el ROE mínimo, <em>pero depende de IFIS</em></div>
+<div class="gk4">
+<div class="kpi"><div class="label">Ingresos 2027 planificados</div><div class="value">$1.326,2 mil</div></div>
+<div class="kpi"><div class="label">Utilidad antes de PT e IR 2027</div><div class="value">$115,9 mil</div></div>
+<div class="kpi"><div class="label">Utilidad neta 2027 (PT 15 %, IR 25 %)</div><div class="value">$73,9 mil</div></div>
+<div class="kpi"><div class="label">ROE sobre capital de $500 mil</div><div class="value">14,8 %</div><div class="delta up">Mínimo 10 %</div></div>
+</div>
+<ul class="bul">
+<li>Propuesta: gestión de cartera por etapas (preventiva a judicial) y contact center omnicanal para bancos, cooperativas, fiduciarias y empresas.</li>
+<li>Plan 2027: ingresos de $1,33 M, con cobranzas (51 %) y servicios (24 %) como núcleo; los clientes IFIS de la Superintendencia de Bancos suman $143 mil.</li>
+<li>Escenario de crecimiento: +15 % en cobranzas y servicios aumenta la utilidad neta a $112,2 mil (ROE 22,4 %), con un costo incremental de 60 %.</li>
+<li>IFIS: con los cuatro clientes, el modelo ajustado llega a un ROE de 9,98 %, a 0,02 puntos del mínimo.</li>
+<li>Condiciones: validar la liquidez (cartera por negociar), la política de comisiones a personas naturales y el recargo de nómina, que no están en el plan.</li>
+</ul></div></section>
+
+<section class="slide content" data-title="Modelo y portafolio"><div class="inner">
+<div class="header"><h3>Plan de negocios 2027</h3><span class="tag">Modelo y portafolio</span></div>
+<div class="title-line">Gestión de cartera <em>por etapas</em></div><p class="sub">Canales omnicanal y trazabilidad de cada gestión.</p>
+<div class="tw"><table class="data"><thead><tr><th class="t">Línea</th><th class="t">Qué incluye</th><th>Ingreso 2027 (USD)</th></tr></thead><tbody>
+<tr><td>Contact center y WhatsApp</td><td class="t">Atención, gestión telefónica, mensajes masivos (SMS, WhatsApp, IVR)</td><td>320.115</td></tr>
+<tr><td>Cobranzas</td><td class="t">Preventiva, temprana, administrativa, dura, terreno, prejudicial y judicial</td><td>681.400</td></tr>
+<tr><td>Cobranzas IFIS (SB)</td><td class="t">Cuatro clientes de la Superintendencia de Bancos desde 2027</td><td>143.035</td></tr>
+<tr><td>Financieros</td><td class="t">Ingresos ganados de cartera e intereses</td><td>180.190</td></tr>
+<tr><td>No operacionales</td><td class="t">Otros ingresos</td><td>1.509</td></tr>
+<tr class="tot"><td>Total ingresos</td><td></td><td>1.326.249</td></tr></tbody></table></div>
+<ul class="bul"><li><b>Ventaja:</b> procesos documentados, personal capacitado, controles de calidad y reportes verificables para la entidad contratante.</li>
+<li><b>Límites:</b> no otorga créditos, no decide castigos ni condonaciones, y solo actúa con mandato escrito del acreedor.</li></ul>
 </div></section>
 
-<section class="slide content" data-title="Portafolio 360" style="display:none"><div class="inner">
-<div class="header"><h3>Plan comercial 2027</h3><span class="tag">Portafolio 360°</span></div>
-<div class="title-line">Cuatro líneas de servicio <em>integradas</em></div><p class="sub">Cuatro líneas de servicio que se complementan.</p>
-<div class="g4">
-<div class="sq ok"><div class="lbl">01 · Recuperación</div><h4>Cobranza 360°</h4><ul><li>Preventiva, administrativa, terreno y judicial</li></ul></div>
-<div class="sq nt"><div class="lbl">02 · Experiencia</div><h4>Customer experience</h4><ul><li>Medición NPS, CSAT y analítica con IA</li></ul></div>
-<div class="sq wa"><div class="lbl">03 · Crecimiento</div><h4>Ventas y retención</h4><ul><li>Prospección, renovaciones y PQRS</li></ul></div>
-<div class="sq nv"><div class="lbl">04 · Operación</div><h4>Back office</h4><ul><li>Ticketing, gestión documental y soporte</li></ul></div>
-</div></div></section>
+<section class="slide content" data-title="Mercado"><div class="inner">
+<div class="header"><h3>Plan de negocios 2027</h3><span class="tag">Mercado</span></div>
+<div class="title-line">La cartera crece y <em>la demanda de cobranza también</em></div>
+<p class="sub">Cartera bruta del sistema y morosidad, 2019–2025 (Superintendencia de Bancos).</p>
+<div class="g2"><div class="card"><div class="cw" style="height:290px"><canvas id="mktChart"></canvas></div></div>
+<div class="sq nt"><h4>Lectura</h4><ul class="bul" style="margin-top:0">
+<li>Cartera 2023–2025: +19,2 %.</li>
+<li>La cartera vencida pasó de $678 M (2023) a $902 M (2025).</li>
+<li>Morosidad: 3,10 % (2023), pico 3,54 % (2024) y 3,42 % (2025).</li>
+<li>Banca privada (jun-2026): cartera de $54.448 M, +13,2 % anual; morosidad 3,05 %.</li>
+<li>Muchas entidades no tienen personal ni tecnología propios para cobrar: esa es la demanda de 360 Connect.</li></ul></div></div>
+</div></section>
 
-<section class="slide content" data-title="Cobranza 360" style="display:none"><div class="inner">
-<div class="header"><h3>Plan comercial 2027</h3><span class="tag">Línea 01 · Cobranza 360°</span></div>
+<section class="slide content" data-title="Clientes IFIS"><div class="inner">
+<div class="header"><h3>Plan de negocios 2027</h3><span class="tag">Clientes objetivo e IFIS</span></div>
+<div class="title-line">104 empresas priorizadas, <em>cuatro clientes IFIS</em></div>
+<p class="sub">Siete sectores objetivo y cuatro clientes de la Superintendencia de Bancos contratados desde 2027.</p>
+<div class="gk4" style="margin-bottom:16px">
+<div class="kpi"><div class="label">Ingreso 2027 cobranzas IFIS</div><div class="value">$143 mil</div></div>
+<div class="kpi"><div class="label">Ingreso 2028 cobranzas IFIS</div><div class="value">$218 mil</div></div>
+<div class="kpi"><div class="label">Empresas priorizadas</div><div class="value">104</div></div>
+<div class="kpi"><div class="label">Mora bancos / cooperativas</div><div class="value" style="font-size:20px">2,9 % / 8,3 %</div></div>
+</div>
+<div class="g2"><div class="card"><div class="cw" style="height:300px"><canvas id="secChart"></canvas></div></div>
+<div class="sq nt"><h4>Prioridad comercial</h4><ul class="bul" style="margin-top:0">
+<li>Azuay, Guayas y Pichincha, con venta directa y socio tecnológico.</li>
+<li>Antes de firmar con cada cliente se mide la cartera vencida real, porque la mora varía mucho por tipo de entidad (bancos 2,9 % frente a cooperativas 8,3 %).</li></ul></div></div>
+</div></section>
+
+<section class="slide content" data-title="Ingresos 2026-2028"><div class="inner">
+<div class="header"><h3>Plan de negocios 2027</h3><span class="tag">Escenario planificado</span></div>
+<div class="title-line">Ingresos por línea <em>2026–2028</em></div><p class="sub">Anexo 2, sección 6.1 (USD mil).</p>
+<div class="g2"><div class="card"><div class="cw" style="height:300px"><canvas id="revChart"></canvas></div></div>
+<div><div class="tw"><table class="data" id="revT"></table></div>
+<ul class="bul"><li>La línea de cobranzas es la principal fuente de ingreso (≈ 50 %).</li>
+<li>IFIS aporta $143 mil en 2027 y $218 mil en 2028.</li>
+<li>Sin IFIS, el crecimiento 2027 sería de 3,0 %; con IFIS es de 15,5 %.</li></ul></div></div>
+</div></section>
+
+<section class="slide content" data-title="Estado de resultados planificado"><div class="inner">
+<div class="header"><h3>Plan de negocios 2027</h3><span class="tag">Estado de resultados</span></div>
+<div class="title-line">Escenario planificado <em>2026–2028</em></div>
+<p class="sub">Anexo 2, sección 6.1 (USD). Participación de trabajadores (PT 15 %) e impuesto a la renta (IR 25 %) calculados por el equipo financiero.</p>
+<div class="tw"><table class="data" id="pyg3"></table></div>
+<p class="sub" style="margin-top:14px">El plan del Anexo 2 no incluye participación ni impuesto a la renta; esas líneas son estimaciones del equipo financiero.</p>
+</div></section>
+
+<section class="slide content" data-title="Costos 2027"><div class="inner">
+<div class="header"><h3>Plan de negocios 2027</h3><span class="tag">Estructura de costos</span></div>
+<div class="title-line">El bloque corporativo es <em>el más costoso</em></div><p class="sub">Costos y gastos del presupuesto del modelo por área asignada (USD; sin financieros).</p>
+<div class="g2"><div class="card"><div class="cw" style="height:300px"><canvas id="costChart"></canvas></div></div>
+<div><div class="kpi" style="margin-bottom:14px"><div class="label">Participación del bloque corporativo</div><div class="value">42 %</div><div class="delta">de los costos</div></div>
+<ul class="bul" style="margin-top:0"><li><b>Corporativo:</b> 467,7 mil, el bloque más grande.</li>
+<li>Servicios administrativos (63.15, outsourcing): 184,9 mil, la partida no salarial más grande.</li>
+<li>Resto de gastos corporativos: 282,8 mil (gastos generales, ventas, D&amp;A y otros).</li>
+<li>La cuenta salarial más grande es sueldos de cobranzas (62.1.1), con 228,8 mil, repartida entre áreas.</li></ul></div></div>
+</div></section>
+
+<section class="slide divider" data-title="Presupuesto 2027"><div><div class="num">08</div><h2>PRESUPUESTO<br>2027</h2><div class="bar-line"></div></div></section>
+
+<section class="slide content" data-title="Presupuesto balance"><div class="inner">
+<div class="header"><h3>Presupuesto 2027</h3><span class="tag">Balance general</span></div>
+<div class="title-line">Balance general <em>proyectado 2027</em></div><p class="sub">Cifras en USD al 31-dic-2027.</p>
+<div class="tw"><table class="data" id="presBG"></table></div>
+</div></section>
+
+<section class="slide content" data-title="Presupuesto P&G"><div class="inner">
+<div class="header"><h3>Presupuesto 2027</h3><span class="tag">Estado de resultados</span></div>
+<div class="title-line">Estado de resultados <em>presupuesto base 2027</em></div><p class="sub">Cifras en USD.</p>
+<div class="tw"><table class="data" id="presPG"></table></div>
+</div></section>
+
+<section class="slide divider" data-title="Anexo"><div><div class="num">09</div><h2>ANEXO<br>PROPUESTA COMERCIAL</h2><p>Contenido de la versión anterior, mantenido como referencia</p><div class="bar-line"></div></div></section>
+
+<section class="slide content" data-title="Cobranza 360"><div class="inner">
+<div class="header"><h3>Anexo</h3><span class="tag">Línea 01 · Cobranza 360°</span></div>
 <div class="title-line">Cobertura total en cada <em>tramo de mora</em></div>
 <div class="g2">
 <div class="sq nt"><div class="lbl">Preventiva · -10 a -3 días</div><h4>Scoring IA + agente 24/7</h4><p>Recordatorios por WhatsApp, SMS y voz.</p></div>
@@ -373,8 +461,8 @@ table.data tr.clk{cursor:pointer}
 <div class="sq nv"><div class="lbl">Judicial · más de +360 días</div><h4>Procesos legales integrales</h4><p>Demandas, embargos y ejecución judicial.</p></div>
 </div></div></section>
 
-<section class="slide content" data-title="Agentes IA" style="display:none"><div class="inner">
-<div class="header"><h3>Plan comercial 2027</h3><span class="tag">Tecnología aplicada · IA</span></div>
+<section class="slide content" data-title="Agentes IA"><div class="inner">
+<div class="header"><h3>Anexo</h3><span class="tag">Tecnología aplicada · IA</span></div>
 <div class="title-line">Agentes virtuales IA: <em>escalabilidad sin interrupciones</em></div>
 <div class="g3">
 <div class="sq nt"><h4>Agente preventivo omnicanal</h4><div class="big">24/7</div><p>Contacto masivo por WhatsApp, SMS y voz antes del vencimiento. Disponibilidad continua sin rotación.</p></div>
@@ -384,8 +472,8 @@ table.data tr.clk{cursor:pointer}
 <div class="sq nv" style="margin-top:14px"><h4>Integración API</h4><p>Conexión directa con el ERP o core actual del cliente.</p></div>
 </div></section>
 
-<section class="slide content" data-title="Cómo trabajamos" style="display:none"><div class="inner">
-<div class="header"><h3>Plan comercial 2027</h3><span class="tag">Cómo trabajamos</span></div>
+<section class="slide content" data-title="Cómo trabajamos"><div class="inner">
+<div class="header"><h3>Anexo</h3><span class="tag">Cómo trabajamos</span></div>
 <div class="title-line">Del diagnóstico a <em>resultados en vivo</em></div>
 <div class="flow">
 <div class="st"><div class="s">PASO 01 · &lt; 48 HORAS</div><h4>Diagnóstico gratuito</h4><div class="t">Análisis de cartera</div><p>Ajuste de scripts, bases y capacitación.</p></div>
@@ -394,8 +482,8 @@ table.data tr.clk{cursor:pointer}
 <div class="st"><div class="s">PASO 04 · MES 3+</div><h4>Expansión 360°</h4><div class="t">Crecimiento</div><p>Propuesta con ROI tras el análisis de cartera.</p></div>
 </div></div></section>
 
-<section class="slide content" data-title="Respaldo institucional" style="display:none"><div class="inner">
-<div class="header"><h3>Plan comercial 2027</h3><span class="tag">Respaldo institucional</span></div>
+<section class="slide content" data-title="Respaldo institucional"><div class="inner">
+<div class="header"><h3>Anexo</h3><span class="tag">Respaldo institucional</span></div>
 <div class="title-line">Seguridad jurídica, operativa y <em>tecnológica</em></div>
 <div class="g4">
 <div class="sq ok"><h4>Normativa SB</h4><p>Procesos auditables bajo control bancario.</p></div>
@@ -404,10 +492,15 @@ table.data tr.clk{cursor:pointer}
 <div class="sq ok"><h4>Trazabilidad total</h4><p>Grabaciones, bitácoras y dashboard diario.</p></div>
 </div></div></section>
 
-<section class="slide divider" data-title="Cierre" style="display:none"><div class="inner" style="max-width:none"><h2>MUCHAS<br>GRACIAS</h2><p>360 Connect · Gestión 2026 y planificación 2027</p><div class="bar-line"></div></div></section>
+<section class="slide content" data-title="Segmentación anterior"><div class="inner">
+<div class="header"><h3>Anexo</h3><span class="tag">Segmentación de la versión anterior</span></div>
+<div class="title-line">119 empresas <em>objetivo</em></div><p class="sub">Versión anterior, previa a la priorización de 104 empresas del plan de negocios.</p>
+<div class="card" id="sectAnt"></div>
+</div></section>
+
+<section class="slide divider" data-title="Cierre"><div><h2>MUCHAS<br>GRACIAS</h2><p>360 Connect · Gestión 2026, planificación y plan de negocios 2027</p><div class="bar-line"></div></div></section>
 
 </main>
-
 <div class="hint" id="hint">← → para navegar · Deslice en móvil</div>
 <div class="controls">
 <button class="nav-btn" id="prev" aria-label="Anterior">‹</button>
@@ -415,22 +508,21 @@ table.data tr.clk{cursor:pointer}
 <div class="dots" id="dots"></div>
 <button class="nav-btn" id="next" aria-label="Siguiente">›</button>
 </div>
-
 <script>
 (function(){
-const slides=[...document.querySelectorAll('.slide')],total=slides.length;
-let cur=0;const $=s=>document.querySelector(s);
+const $=s=>document.querySelector(s);
+const slides=[...document.querySelectorAll('#slides > section')],total=slides.length;
+let cur=0;
 const fmt=v=>Math.round(v).toLocaleString('es-EC');
 const fp=v=>(v>=0?'+':'')+v.toFixed(2).replace('.',',')+'%';
-const pc=v=>v.toFixed(2).replace('.',',')+'%';
+const sum=a=>a.reduce((x,y)=>x+y,0);
 
-/* ---------- Índice y puntos ---------- */
-const secs={'Gestión 2026':'Gestión 2026','Objetivos 2026':'Objetivos y proyectos','Estado de resultados':'Estados financieros','Modelo de negocio':'Planificación 2027','Plan comercial':'Plan comercial 2027'};
+/* ---------- Índice ---------- */
 const dotsEl=$('#dots'),ml=$('#menuList');
 slides.forEach((s,i)=>{
-  const d=document.createElement('button');d.className='dot';d.onclick=()=>go(i);dotsEl.appendChild(d);
   const t=s.dataset.title;
-  if(secs[t]){const h=document.createElement('li');h.className='sec';h.textContent=secs[t];ml.appendChild(h);}
+  const d=document.createElement('button');d.className='dot';d.onclick=()=>go(i);dotsEl.appendChild(d);
+  if(s.classList.contains('divider')&&i>0){const h=document.createElement('li');h.className='sec';h.textContent=t;ml.appendChild(h);}
   const li=document.createElement('li'),b=document.createElement('button');
   b.innerHTML=`<span class="n">${String(i+1).padStart(2,'0')}</span><span>${t}</span>`;
   b.onclick=()=>{closeMenu();go(i)};li.appendChild(b);ml.appendChild(li);
@@ -440,7 +532,7 @@ slides.forEach((s,i)=>{
 function go(i){
   if(i<0||i>=total||i===cur)return;
   slides[cur].classList.remove('active');
-  cur=i;const s=slides[cur];s.style.display='';s.classList.add('active');s.scrollTop=0;
+  cur=i;const s=slides[cur];s.classList.add('active');s.scrollTop=0;
   enter(s);update();
 }
 function update(){
@@ -450,7 +542,6 @@ function update(){
   $('#progress').style.width=(cur/(total-1)*100)+'%';
   history.replaceState(null,'','#'+(cur+1));
 }
-slides.forEach((s,i)=>{if(!s.classList.contains('active'))s.style.display='none';});
 $('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
 document.addEventListener('keydown',e=>{
   if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1)}
@@ -468,134 +559,156 @@ document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>
   e.preventDefault();const i=slides.findIndex(s=>s.dataset.title===a.dataset.go);if(i>=0)go(i);
 }));
 
-/* ---------- Datos ---------- */
+/* ---------- Tablas ---------- */
+function T(el,head,rows,opt={}){
+  let h='<thead><tr>'+head.map((c,i)=>`<th class="${i===0||(opt.textCols||[]).includes(i)?'t':''}">${c}</th>`).join('')+'</tr></thead><tbody>';
+  rows.forEach(r=>{
+    let cls='';let cells=r;
+    if(typeof r==='object'&&!Array.isArray(r)){cls=r.c||'';cells=r.v;}
+    h+=`<tr class="${cls}">`+cells.map((c,i)=>{
+      let k=(i===0||(opt.textCols||[]).includes(i))?'t':'';
+      if(opt.signCols&&opt.signCols.includes(i)&&typeof c==='string'){k+=c.startsWith('-')||c.startsWith('(')?' neg':(c.startsWith('+')||c.startsWith('>')?' pos':'');}
+      return `<td class="${k.trim()}">${c}</td>`;}).join('')+'</tr>';
+  });
+  el.innerHTML=h+'</tbody>';
+}
+const TOT=v=>({c:'tot',v});const HDR=v=>({c:'hdr',v});
+
+/* ---------- KPIs cobranza / servicios / cliente ---------- */
 const months=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
 const cob25=[28899,23667,32270,33995,35942,34884,29922,41460,32912,22930,28001,30392];
 const cob26=[26416.35,24308.81,33936.48,28540.11,28976.62,30071.86,25626.27,21497.01,28071.82,20277.26];
-const sum=a=>a.reduce((x,y)=>x+y,0);
 const c25=sum(cob25),c26=sum(cob26),c25y=sum(cob25.slice(0,10)),cv=(c26-c25y)/c25y*100;
 const svc=[{n:'Estación',a:210381,b:187684},{n:'WPP',a:49117,b:56127},{n:'Omnicanalidad',a:35327,b:27849},{n:'Renta PC',a:16369,b:19877},{n:'IVR',a:5000,b:0}];
 const s25=sum(svc.map(x=>x.a)),s26=sum(svc.map(x=>x.b)),sv=(s26-s25)/s25*100;
-const cli=[{y:'2024',v:[92351,83861,67587,0]},{y:'2025',v:[114889,127425,32867,100092]},{y:'2026',v:[89427,86933,25833,65529]}];
-const cliT=[296667,298219,126287,165621];
-
-/* ---------- KPIs y tablas ---------- */
-const kpi=(l,v,d,dn,p)=>`<div class="kpi"><div class="label">${l}</div><div class="value" ${p?'data-pct':'data-num'}="${v}">0</div><div class="delta ${dn?'down':'up'}">${d}</div></div>`;
+const kpi=(l,v,d,dn,p)=>`<div class="kpi"><div class="label">${l}</div><div class="value" ${p?'data-pct':'data-num'}="${v}">${p?'0%':'0'}</div><div class="delta ${dn?'down':'up'}">${d}</div></div>`;
 $('#cobK').innerHTML=kpi('Total cobranza 2025',c25,'12 meses')+kpi('Total cobranza 2026',c26,'Enero – octubre')+kpi('Variación vs. 2025 (mismo periodo)',cv,(cv<0?'▼ ':'▲ ')+'frente a ene–oct 2025',cv<0,true);
 $('#svcK').innerHTML=kpi('Total servicios 2025',s25,'Base de comparación')+kpi('Total servicios 2026',s26,'Año en curso')+kpi('Variación total',sv,(sv<0?'▼ ':'▲ ')+'frente a 2025',sv<0,true);
 const st=$('#svcT tbody');
 svc.forEach((x,i)=>{const v=x.a?(x.b-x.a)/x.a*100:null;st.insertAdjacentHTML('beforeend',`<tr class="clk" data-i="${i}"><td>${x.n}</td><td>${fmt(x.a)}</td><td>${fmt(x.b)}</td><td class="${v===null?'':v>=0?'pos':'neg'}">${v===null?'—':fp(v)}</td></tr>`)});
 st.insertAdjacentHTML('beforeend',`<tr class="tot"><td>Total</td><td>${fmt(s25)}</td><td>${fmt(s26)}</td><td class="${sv<0?'neg':'pos'}">${fp(sv)}</td></tr>`);
-st.querySelectorAll('tr[data-i]').forEach(r=>r.onclick=()=>hl(+r.dataset.i));
-function hl(i){st.querySelectorAll('tr[data-i]').forEach(r=>r.classList.toggle('sel',+r.dataset.i===i));}
+st.querySelectorAll('tr[data-i]').forEach(r=>r.onclick=()=>st.querySelectorAll('tr[data-i]').forEach(x=>x.classList.toggle('sel',x===r)));
+const cli=[{y:'2024',v:[92351,83861,67587,0]},{y:'2025',v:[114889,127425,32867,100092]},{y:'2026',v:[89427,86933,25833,65529]}];
+const cliT=[296667,298219,126287,165621];
 const ct=$('#cliT tbody');
 cli.forEach(r=>ct.insertAdjacentHTML('beforeend',`<tr><td>${r.y}</td>${r.v.map(x=>`<td>${x?fmt(x):'—'}</td>`).join('')}<td>${fmt(sum(r.v))}</td></tr>`));
 ct.insertAdjacentHTML('beforeend',`<tr class="tot"><td>Total</td>${cliT.map(x=>`<td>${fmt(x)}</td>`).join('')}<td>${fmt(sum(cliT))}</td></tr>`);
 
-/* Proyectos */
+/* ---------- Proyectos ---------- */
 const proy=[
-['Financiera','Eficiencia financiera','Analista financiero',68.2,'Ejecutado: automatización de estados financieros con alertas tempranas. Pendiente: alinear la estructura financiera con NIIF 18 (nov, dic).'],
-['Clientes','Fortalecimiento del modelo de servicio','Coordinador comercial',91.7,'Ejecutado: diagnóstico de servicios, contratos y márgenes por cliente. Pendiente: definir contratos con nuevos modelos.'],
-['Clientes','Experiencia de servicio','Gerente comercial',46.7,'Ejecutado: encuestas y métricas CX (NPS, CES, CSAT) para clientes de GAINPHONE. Pendiente: pruebas piloto (nov, dic).'],
-['Procesos internos','Implementación tecnológica','Coordinador de operaciones',81.7,'Ejecutado: integración Sunidos, Sweeden, campaña Hyundai y agente virtual KIA. Pendiente: campaña Acosaustro en herramienta tecnológica (dic).'],
+['Financiera','Eficiencia financiera','Analista financiero',68.2,'Ejecutado: automatización de estados financieros con creación de alertas tempranas. Pendiente: alinear la estructura financiera con NIIF 18 (nov, dic).'],
+['Clientes','Fortalecimiento del modelo de servicio','Coordinador comercial',91.7,'Ejecutado: estructuración y rentabilidad comercial mediante el diagnóstico de servicios, contratos y márgenes por cliente. Pendiente: definir contratos con nuevos modelos.'],
+['Clientes','Experiencia de servicio','Gerente comercial',46.7,'Ejecutado: encuestas y métricas CX (NPS, CES, CSAT) para clientes de GAINPHONE. Pendiente: definición y ejecución de pruebas piloto (nov, dic).'],
+['Procesos internos','Implementación tecnológica','Coordinador de operaciones',81.7,'Ejecutado: integración Sunidos, Sweeden, campaña de servicios Hyundai y agente virtual KIA. Pendiente: campaña Acosaustro en herramienta tecnológica (dic).'],
 ['Crecimiento','Plan de capacitación','Gerente de talento humano',91.9,'Ejecutado: levantamiento, programación y ejecución del plan. Pendiente: informe final y graduación.'],
-['Crecimiento','Plan de desarrollo','Gerente de talento humano',64.4,'Ejecutado: estructuración y diagnóstico. Pendiente: etapa de seguimiento.'],
-['Crecimiento','Clima y cultura','Gerente de talento humano',100,'Ejecutado: encuesta con consultoría externa; resultados socializados la primera semana de diciembre. Pendiente: planes de acción 2027.']];
+['Crecimiento','Plan de desarrollo','Gerente de talento humano',64.4,'Ejecutado: etapa de estructuración y diagnóstico. Pendiente: etapa de seguimiento.'],
+['Crecimiento','Clima y cultura','Gerente de talento humano',100,'Ejecutado: sensibilización y encuesta de clima y cultura con consultoría externa; socialización de resultados en la primera semana de diciembre. Pendiente: planes de acción 2027.']];
 $('#proy').innerHTML=proy.map(p=>{const c=p[3]<=70?'red':p[3]<90?'amber':'green',l=p[3]<=70?'En riesgo':p[3]<90?'Retrasado':'Cumplido';
   return `<div class="sq ${c==='red'?'ko':c==='amber'?'wa':'ok'}"><div class="lbl">${p[0]}</div><h4>${p[1]}</h4><div style="display:flex;justify-content:space-between;align-items:center;margin:6px 0"><span class="big" style="font-size:22px">${p[3].toFixed(1).replace('.',',')}%</span><span class="pill ${c}">${l}</span></div><div class="pb"><span style="--w:${p[3]}%"></span></div><div class="lbl">Responsable: ${p[2]}</div><p style="color:var(--ink)">${p[4]}</p></div>`}).join('');
 
-/* Segmentación */
-const sec=[['Aseguradoras',17,'Gestión de cartera + CX post-siniestro'],['Automotriz',14,'Cobranza + retención + CX'],['Comercial / retail',9,'Cobranza preventiva + fidelización'],['Industrial',8,'Cobranza administrativa + back office'],['Construcción / inmobiliaria',17,'Cobranza prejudicial especializada'],['Fiduciaria',26,'Administración de cartera y reportería'],['Otros (telecom, salud)',28,'Exploración y expansión omnicanal']];
-const mx=Math.max(...sec.map(x=>x[1]));
-$('#sect').innerHTML=sec.map(x=>`<div class="sr"><strong>${x[0]}</strong><div class="b"><span style="--w:${x[1]/mx*100}%"></span></div><div class="n">${x[1]}</div><div class="s">${x[2]}</div></div>`).join('')+`<div class="sr" style="border:0"><strong>Total</strong><span></span><div class="n">${sum(sec.map(x=>x[1]))}</div></div>`;
-
-/* Estado de resultados: formato de la plantilla */
+/* ---------- Estado de resultados (formato de la plantilla) ---------- */
 const er=[
 ['Ingresos Financieros','236.540','24,71%','210.251','21,00%','26.289','12,50%','43.308','2,17%','193.232','>100%'],
 ['Egresos Financieros','810','0,08%','53.569','5,35%','-52.759','-98,49%','1.163','0,06%','-353','69,63%'],
 ['Provisiones de Cartera','0','0,00%','0','0,00%','0','0%','45.491','2,28%','-45.491','0,00%'],
-['Margen Ordinario','235.730','24,62%','156.682','15,65%','79.048','50,45%','-3.347','-0,17%','239.077','>100%','t'],
-['','','','','','','','','','',''],
+['Margen Ordinario','235.730','24,62%','156.682','15,65%','79.048','50,45%','-3.347','-0,17%','239.077','>100%','T'],
+null,
 ['Ingresos Operativos','719.533','75,16%','790.091','78,91%','-70.558','-8,93%','1.947.738','97,79%','-1.228.205','36,94%'],
 ['Costos Operativos','129.560','13,53%','124.882','12,47%','4.678','3,75%','1.098.385','55,15%','-968.824','11,80%'],
-['Margen Operativo Bruto','825.702','86,25%','821.890','82,08%','3.812','0,46%','846.006','42,48%','-20.304','97,60%','t'],
-['','','','','','','','','','',''],
+['Margen Operativo Bruto','825.702','86,25%','821.890','82,08%','3.812','0,46%','846.006','42,48%','-20.304','97,60%','T'],
+null,
 ['Gastos Generales','812.623','84,89%','705.610','70,47%','107.012','15,17%','725.297','36,41%','87.326','>100%'],
 ['Gastos de Personal','570.487','59,59%','517.949','51,73%','52.538','10,14%','520.582','26,14%','49.905','>100%'],
 ['Gastos de Operación','242.136','25,29%','187.661','18,74%','54.474','29,03%','204.715','10,28%','37.420','>100%'],
-['Margen Operativo Neto','13.080','1,37%','116.280','11,61%','-103.200','-88,75%','120.709','6,06%','-107.630','10,84%','t'],
-['','','','','','','','','','',''],
+['Margen Operativo Neto','13.080','1,37%','116.280','11,61%','-103.200','-88,75%','120.709','6,06%','-107.630','10,84%','T'],
+null,
 ['Gastos No Operacionales','12.972','1,36%','5.865','0,59%','7.107','>100%','5.859','0,29%','7.113','>100%'],
 ['Gastos no deducibles','7.534','0,79%','2.599','0,26%','4.934','>100%','0','0,00%','7.534','0%'],
 ['Depreciaciones y Amortizaciones','5.438','0,57%','3.266','0,33%','2.172','66,52%','5.859','0,29%','-421','92,82%'],
 ['Ingresos No Operacionales','1.220','0,13%','969','0,10%','251','25,90%','726','0,04%','494','>100%'],
 ['Ingresos No Operativos','1.220','0,13%','969','0,10%','251','25,90%','726','0,04%','494','>100%'],
-['Utilidad Antes de Impuestos','1.328','0,14%','111.384','11,12%','-110.056','-98,81%','115.576','5,80%','-114.249','1,15%','t']];
-const erB=$('#erT tbody');
-er.forEach(r=>{
-  if(r[0]===''){erB.insertAdjacentHTML('beforeend','<tr><td colspan="11" style="padding:3px"></td></tr>');return;}
-  const tot=r[11]==='t';
-  const cells=r.slice(1,11).map((c,i)=>{let k='';if(i===4||i===9){k=c.startsWith('-')?'neg':(c.startsWith('>')||c.startsWith('+')?'pos':'');}
-    return `<td class="${k}">${c}</td>`}).join('');
-  erB.insertAdjacentHTML('beforeend',`<tr class="${tot?'hdr':''}"><td>${r[0]}</td>${cells}</tr>`);
-});
-erB.insertAdjacentHTML('beforeend','<tr><td colspan="11" class="t" style="color:var(--muted);font-size:11.5px">Cumplimiento: porcentaje alcanzado frente al presupuesto. Revisar la base del presupuesto (anual o mensual) antes de comparar.</td></tr>');
+['Utilidad Antes de Impuestos','1.328','0,14%','111.384','11,12%','-110.056','-98,81%','115.576','5,80%','-114.249','1,15%','T']];
+const erRows=er.map(r=>{if(!r)return {c:'sp',v:['','','','','','','','','','','']};const cls=r[11]?'hdr':'';return {c:cls,v:r.slice(0,11)}});
+T($('#erT'),['Concepto','Oct-26','%','Oct-25','%','Variación','%','Pres. Oct-26','%','Variación','Cumplimiento'],erRows,{signCols:[5,6,9,10]});
+$('#erT').insertAdjacentHTML('beforeend','<tr class="note"><td colspan="11">Cumplimiento: porcentaje alcanzado frente al presupuesto. Revisar si la base del presupuesto es anual o mensual antes de comparar.</td></tr>');
 $('#erK').innerHTML=kpi('Utilidad antes de impuestos (oct-26)',1328,'▼ vs. 111.384 en oct-25',true)+kpi('Margen operativo neto (oct-26)',13080,'▼ vs. 116.280 en oct-25',true)+kpi('Variación utilidad vs. oct-25',-98.81,'▼ caída significativa',true,true);
 
-/* ---------- Gráficos (cargan al primer uso) ---------- */
-let libReady=null;
-function loadChart(){
-  if(window.Chart)return Promise.resolve();
-  if(libReady)return libReady;
-  libReady=new Promise((res,rej)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js';s.onload=res;s.onerror=rej;document.head.appendChild(s);});
-  return libReady;
-}
-const opts=(extra)=>Object.assign({responsive:true,maintainAspectRatio:false,animation:{duration:700},plugins:{legend:{position:'top',labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt(c.parsed.y??c.parsed.x)}`}}},scales:{y:{ticks:{callback:v=>fmt(v)},grid:{color:'#eef1f6'}},x:{grid:{display:false}}}},extra||{});
+/* ---------- Presupuesto 2027 ---------- */
+T($('#presBG'),['Cuenta','31-dic-2027 proyectado (USD)'],[
+HDR(['ACTIVOS','']),['Caja y bancos','153.919'],['Cuentas por cobrar clientes y otras (neto)','182.149'],['Cartera por negociar (activos financieros)','1.076.947'],['Inventario (neto de provisión)','30.196'],['Anticipos y otros activos corrientes','59.140'],['Activos por impuestos corrientes','54.790'],['Propiedad, planta, equipo e intangibles (neto)','54.933'],['Activos por impuestos diferidos','82.934'],
+TOT(['TOTAL ACTIVOS','1.695.009']),
+HDR(['PASIVOS','']),['Proveedores y cuentas por pagar','45.202'],['Obligaciones financieras (leasing, sobregiros, cheques)','60.779'],['Obligaciones laborales, IESS y fiscales','123.337'],['Otros pasivos corrientes','41.671'],['Impuesto a la renta y participación por pagar','–'],['Provisiones por beneficios a largo plazo','44.068'],
+TOT(['TOTAL PASIVOS','315.057']),
+HDR(['PATRIMONIO','']),['Capital social','500.000'],['Reservas (legal y facultativa)','1.081.504'],['Otros resultados integrales','58.497'],['Resultados acumulados (déficit)','(235.554)'],['Resultado del ejercicio','(24.494)'],
+TOT(['TOTAL PATRIMONIO','1.379.953']),
+TOT(['TOTAL PASIVO + PATRIMONIO','1.695.009'])],{signCols:[1]});
+T($('#presPG'),['Concepto','Presupuesto base 2027 (USD)'],[
+['Servicios (contact center, WhatsApp, telefonía)','363.984,83'],['Cobranzas (cobranza, consultoría, cartera)','656.977,49'],['Comisiones (410301)','71.929,65'],
+TOT(['INGRESOS DE ACTIVIDADES ORDINARIAS','1.092.891,97']),['Costo de ventas: costo directo (61 y 62, incluye WhatsApp)','(652.755,67)'],
+TOT(['UTILIDAD BRUTA','440.136,30']),['Otros ingresos operativos (67.x, cartera)','113.297,49'],['Gastos de ventas (64)','(13.253,20)'],['Gastos de administración: gastos generales (63 sin 63.1)','(379.437,40)'],['Gastos de administración: nómina administrativa (63.1)','(57.850,48)'],['Otros gastos operativos (66)','(10.451,28)'],['Ajustes de escenario: recargo nómina, SBU y comisiones personas naturales','–'],['Amortización y deterioro (65)','(6.721,84)'],
+TOT(['UTILIDAD OPERATIVA (subtotal NIIF 18)','85.719,59']),['Resultados de inversiones','–'],
+TOT(['UTILIDAD ANTES DE FINANCIAMIENTO E IMPUESTOS','85.719,59']),['Gastos financieros (67.1, costo de chequera)','(1.001,15)'],['Ingresos financieros','–'],
+TOT(['UTILIDAD ANTES DE IMPUESTOS (antes de PT e IR)','84.718,44']),['(-) Participación de trabajadores 15 %','–'],['(-) Impuesto a la renta 25 %','–'],
+TOT(['UTILIDAD NETA DEL EJERCICIO','–'])],{signCols:[1]});
+
+/* ---------- Plan de negocios ---------- */
+T($('#pyg3'),['USD','2026','2027','2028'],[
+['Ingresos totales','1.148.752','1.326.249','1.448.698'],['Gastos operacionales','1.137.146','1.200.121','1.272.624'],['Otros gastos (financieros y no operacionales)','10.012','10.213','10.417'],
+TOT(['Total costos y gastos','1.147.159','1.210.334','1.283.041']),TOT(['Utilidad antes de PT e IR','1.593','115.916','165.656']),
+['Participación de trabajadores 15 % (calculada)','-239','-17.387','-24.848'],['Impuesto a la renta 25 % (calculado)','-339','-24.632','-35.202'],
+TOT(['Utilidad neta','1.016','73.896','105.606']),['ROE sobre $500 mil','0,2 %','14,8 %','21,1 %']]);
+T($('#revT'),['USD','2026','2027','2028'],[TOT(['Ingresos totales','1.148.752','1.326.249','1.448.698']),['Crecimiento anual','–','15,5 %','9,2 %'],['Cobranzas IFIS','–','143.035','218.155']]);
+
+/* ---------- Gráficos (carga diferida) ---------- */
+let libP=null;
+function lib(){if(window.Chart)return Promise.resolve();if(libP)return libP;
+  libP=new Promise((res,rej)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)});return libP}
 const charts={};
-function mk(id,cfg){if(charts[id])return;charts[id]=new Chart(document.getElementById(id),cfg);}
-function buildCharts(id){
-  if(id==='cobChart'){
-    const line=false;
-    mk('cobChart',{type:'bar',data:{labels:months,datasets:[{label:'2025',data:cob25,backgroundColor:'#002060',borderRadius:4},{label:'2026',data:[...cob26,null,null],backgroundColor:'#00B050',borderRadius:4}]},options:opts()});
-  }
-  if(id==='svcChart')mk('svcChart',{type:'bar',data:{labels:svc.map(x=>x.n),datasets:[{label:'2025',data:svc.map(x=>x.a),backgroundColor:'#002060',borderRadius:4},{label:'2026',data:svc.map(x=>x.b),backgroundColor:'#1D9B77',borderRadius:4}]},options:opts({indexAxis:'y'})});
-  if(id==='cliChart')mk('cliChart',{type:'bar',data:{labels:['Globalplan','Portcoll','Banco del Austro','Recacsur'],datasets:[{label:'2024',data:[92351,83861,67587,0],backgroundColor:'rgba(0,32,96,.35)',borderRadius:4},{label:'2025',data:[114889,127425,32867,100092],backgroundColor:'#002060',borderRadius:4},{label:'2026',data:[89427,86933,25833,65529],backgroundColor:'#00B050',borderRadius:4}]},options:opts()});
-  if(id==='erChart'){const k=['Margen Ordinario','Margen Operativo Bruto','Margen Operativo Neto','Utilidad Antes de Impuestos'];const v=(i)=>k.map(n=>+er.find(r=>r[0]===n)[i].replace(/\./g,'').replace(',','.'));
-    mk('erChart',{type:'bar',data:{labels:['Margen ordinario','Margen op. bruto','Margen op. neto','Utilidad antes de imp.'],datasets:[{label:'Oct-25',data:v(3),backgroundColor:'#002060',borderRadius:4},{label:'Oct-26',data:v(1),backgroundColor:'#00B050',borderRadius:4}]},options:opts()});}
+const base=(extra)=>Object.assign({responsive:true,maintainAspectRatio:false,animation:{duration:700},plugins:{legend:{position:'top',labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt(c.parsed.y??c.parsed.x)}`}}},scales:{y:{ticks:{callback:v=>fmt(v)},grid:{color:'#eef1f6'}},x:{grid:{display:false}}}},extra||{});
+const bar=(l,c)=>({label:l,data:[],backgroundColor:c,borderRadius:4});
+function mk(id,cfg){if(charts[id])return;charts[id]=new Chart(document.getElementById(id),cfg)}
+function build(id){
+  if(id==='cobChart')return mk(id,{type:'bar',data:{labels:months,datasets:[{label:'2025',data:cob25,backgroundColor:'#002060',borderRadius:4},{label:'2026',data:[...cob26,null,null],backgroundColor:'#00B050',borderRadius:4}]},options:base()});
+  if(id==='svcChart')return mk(id,{type:'bar',data:{labels:svc.map(x=>x.n),datasets:[{label:'2025',data:svc.map(x=>x.a),backgroundColor:'#002060',borderRadius:4},{label:'2026',data:svc.map(x=>x.b),backgroundColor:'#1D9B77',borderRadius:4}]},options:base({indexAxis:'y'})});
+  if(id==='cliChart')return mk(id,{type:'bar',data:{labels:['Globalplan','Portcoll','Banco del Austro','Recacsur'],datasets:[{label:'2024',data:[92351,83861,67587,0],backgroundColor:'rgba(0,32,96,.35)',borderRadius:4},{label:'2025',data:[114889,127425,32867,100092],backgroundColor:'#002060',borderRadius:4},{label:'2026',data:[89427,86933,25833,65529],backgroundColor:'#00B050',borderRadius:4}]},options:base()});
+  if(id==='erChart')return mk(id,{type:'bar',data:{labels:['Margen ordinario','Margen op. bruto','Margen op. neto','Utilidad antes de imp.'],datasets:[{label:'Oct-25',data:[156682,821890,116280,111384],backgroundColor:'#002060',borderRadius:4},{label:'Oct-26',data:[235730,825702,13080,1328],backgroundColor:'#00B050',borderRadius:4}]},options:base()});
+  if(id==='mktChart')return mk(id,{type:'bar',data:{labels:['2019','2020','2021','2022','2023','2024','2025'],datasets:[{label:'Cartera bruta (USD mil millones)',data:[29854,30145,34210,38940,42315,46180,50420],backgroundColor:'#002060',borderRadius:4}]},options:base({plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>fmt(c.parsed.y)}}}})});
+  if(id==='secChart')return mk(id,{type:'bar',data:{labels:['Fiduciaria','Construcción / inmobiliaria','Aseguradoras','Automotriz','Financiero','Comercial / retail','Industrial'],datasets:[{label:'Empresas',data:[26,17,17,14,13,9,8],backgroundColor:'#1D9B77',borderRadius:4}]},options:base({indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.x+' empresas'}}}})});
+  if(id==='revChart')return mk(id,{type:'bar',data:{labels:['2026','2027','2028'],datasets:[{label:'Servicios',data:[310.8,320.1,332.9],backgroundColor:'#002060',borderRadius:4},{label:'Cobranzas',data:[661.6,681.4,708.7],backgroundColor:'#1D9B77',borderRadius:4},{label:'Cobranzas IFIS',data:[0,143.0,218.2],backgroundColor:'#00B050',borderRadius:4},{label:'Financieros y otros',data:[176.4,181.7,189.0],backgroundColor:'#3BA7A0',borderRadius:4}]},options:base({scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,ticks:{callback:v=>fmt(v)},grid:{color:'#eef1f6'}}},plugins:{legend:{position:'top',labels:{usePointStyle:true,boxWidth:8}},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${fmt(c.parsed.y)} mil`}}}})});
+  if(id==='costChart')return mk(id,{type:'bar',data:{labels:['Corporativo','Cobranzas','Servicios'],datasets:[{label:'Costos y gastos (USD)',data:[467714,434681,218075],backgroundColor:['#002060','#1D9B77','#00B050'],borderRadius:4}]},options:base({plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>fmt(c.parsed.y)}}}})});
 }
+const chartSlides={'Productividad':['cobChart'],'Servicios':['svcChart'],'Cobranza por cliente':['cliChart'],'Estado de resultados':['erChart'],'Mercado':['mktChart'],'Clientes IFIS':['secChart'],'Ingresos 2026-2028':['revChart'],'Costos 2027':['costChart']};
 $('#cobTabs').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   document.querySelectorAll('#cobTabs button').forEach(x=>x.classList.toggle('on',x===b));
   const line=b.dataset.m==='line';
-  if(charts.cobChart){charts.cobChart.destroy();delete charts.cobChart;}
+  if(charts.cobChart){charts.cobChart.destroy();delete charts.cobChart}
   mk('cobChart',{type:line?'line':'bar',data:{labels:months,datasets:[
     {label:'2025',data:cob25,borderColor:'#002060',backgroundColor:line?'rgba(0,32,96,.12)':'#002060',fill:line,tension:.3,borderRadius:4},
-    {label:'2026',data:[...cob26,null,null],borderColor:'#00B050',backgroundColor:line?'rgba(0,176,80,.12)':'#00B050',fill:line,tension:.3,borderRadius:4}]},options:opts()});
+    {label:'2026',data:[...cob26,null,null],borderColor:'#00B050',backgroundColor:line?'rgba(0,176,80,.12)':'#00B050',fill:line,tension:.3,borderRadius:4}]},options:base()});
 });
-const chartSlides={'Productividad':'cobChart','Servicios':'svcChart','Cobranza por cliente':'cliChart','Estado de resultados':'erChart'};
 
-/* ---------- Hitos y tarjetas desplegables ---------- */
+/* ---------- Tarjetas y hitos colapsables ---------- */
 document.querySelectorAll('.hito.c').forEach(h=>h.addEventListener('click',()=>h.classList.toggle('c')));
-document.querySelectorAll('.sq.c ul').forEach(u=>u.style.display='');
-document.querySelectorAll('.sq.c').forEach(s=>s.querySelector('ul').style.display='none');
-document.querySelectorAll('.sq.c').forEach(s=>s.addEventListener('click',()=>{const u=s.querySelector('ul');u.style.display=u.style.display==='none'?'grid':'none';}));
-document.querySelectorAll('.hito.c .hint-t').forEach(h=>h.textContent='');
+document.querySelectorAll('#sectAnt').forEach(el=>{
+  const rows=[['Aseguradoras',17,'Gestión de cartera + CX post-siniestro'],['Automotriz',14,'Cobranza + retención + CX'],['Comercial / retail',9,'Cobranza preventiva + fidelización'],['Industrial',8,'Cobranza administrativa + back office'],['Construcción / inmobiliaria',17,'Cobranza prejudicial especializada'],['Fiduciaria',26,'Administración de cartera y reportería'],['Otros (telecom, salud)',28,'Exploración y expansión omnicanal']];
+  const mx=Math.max(...rows.map(x=>x[1]));
+  el.innerHTML=rows.map(x=>`<div class="sr"><strong>${x[0]}</strong><div class="b"><span style="--w:${x[1]/mx*100}%"></span></div><div class="n">${x[1]}</div><div style="grid-column:1/-1;font-size:12px;color:var(--muted);margin-top:-4px">${x[2]}</div></div>`).join('')+`<div class="sr" style="border:0"><strong>Total</strong><span></span><div class="n">119</div></div>`;
+});
 
-function countUp(el,to,pct){
-  const t0=performance.now(),d=700;
-  (function f(t){const p=Math.min((t-t0)/d,1),v=to*(1-Math.pow(1-p,3));el.textContent=pct?fp(v):fmt(v);if(p<1)requestAnimationFrame(f)})(t0);
-}
+/* ---------- Animaciones al entrar ---------- */
+function countUp(el,to,pct){const t0=performance.now(),d=700;
+  (function f(t){const p=Math.min((t-t0)/d,1),v=to*(1-Math.pow(1-p,3));el.textContent=pct?fp(v):fmt(v);if(p<1)requestAnimationFrame(f)})(t0)}
 function enter(s){
   s.querySelectorAll('[data-num]').forEach(el=>countUp(el,+el.dataset.num,false));
   s.querySelectorAll('[data-pct]').forEach(el=>countUp(el,+el.dataset.pct,true));
-  const k=chartSlides[s.dataset.title];
-  if(k)loadChart().then(()=>{if(cur===slides.indexOf(s))buildCharts(k);});
-  if(s.dataset.title==='Estado de resultados'||s.dataset.title==='Cobranza por cliente'){}
+  const ids=chartSlides[s.dataset.title];
+  if(ids)lib().then(()=>{if(slides[cur]===s)ids.forEach(build)}).catch(()=>{});
 }
-slides.forEach(s=>{if(s.classList.contains('active'))enter(s)});
-update();
+slides[0].classList.add('active');
+update();enter(slides[0]);
 const h=parseInt(location.hash.slice(1),10);
-if(h>=1&&h<=total&&h!==1){slides[0].classList.remove('active');slides[0].style.display='none';cur=h-1;const s=slides[cur];s.style.display='';s.classList.add('active');enter(s);update();}
+if(h>1&&h<=total){slides[0].classList.remove('active');cur=h-1;slides[cur].classList.add('active');enter(slides[cur]);update()}
 setTimeout(()=>{const x=$('#hint');x.classList.add('show');setTimeout(()=>x.classList.remove('show'),3000)},800);
 })();
 </script>

@@ -493,8 +493,8 @@ export const collectionPillars = [
  * noindex del encabezado) o cambia `src` si cambia el nombre.
  */
 export const indicatorsDeck = {
-  title: "Gestión 2026 y planificación 2027",
-  text: "Resultados, objetivos, proyectos y estados financieros 2026, y el plan estratégico y comercial para 2027.",
+  title: "Gestión 2026, planificación y plan de negocios 2027",
+  text: "Resultados, objetivos, proyectos y estados financieros 2026, y para 2027 el plan estratégico y comercial, el plan de negocios y el presupuesto.",
   src: "/indicadores/gestion-2026.html",
 };
 

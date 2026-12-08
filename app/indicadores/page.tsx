@@ -7,7 +7,7 @@ import { indicatorsDeck } from "@/lib/content";
    (ni esta página ni el HTML de la presentación) y no está en el sitemap. */
 export const metadata: Metadata = {
   title: "Indicadores",
-  description: "Gestión 2026 y planificación 2027 de 360°Connect.",
+  description: "Gestión 2026, planificación y plan de negocios 2027 de 360°Connect.",
   alternates: { canonical: "/indicadores" },
   robots: { index: false, follow: false },
 };
