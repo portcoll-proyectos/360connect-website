@@ -6,20 +6,13 @@ const icons: Record<(typeof included.items)[number]["key"], LucideIcon> = {
   dashboard: LayoutDashboard,
 };
 
-/* Lo que trae cada campaña: 72 horas de configuración, reportes diarios y dashboard.
+/* Lo que trae cada campaña: reportes diarios y dashboard en línea.
    Sirve sobre la banda índigo ("dark") y sobre fondo claro ("light"). */
 export default function Included({ tone = "dark" }: { tone?: "dark" | "light" }) {
   // Sobre la banda cuelga de un h2; dentro del proceso, de un h3.
   const Heading = tone === "light" ? "h4" : "h3";
   return (
     <ul className={`included included-${tone}`} data-reveal-group>
-      <li className="included-figure" data-reveal-item>
-        <strong>
-          {included.setupHours}
-          <span> h</span>
-        </strong>
-        <p>{included.setupText}</p>
-      </li>
       {included.items.map((item) => {
         const Icon = icons[item.key];
         return (

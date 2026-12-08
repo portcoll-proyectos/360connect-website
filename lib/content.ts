@@ -122,11 +122,7 @@ export const workflow = {
     { title: "Revisión de script", text: "Te damos sugerencias según nuestra experiencia." },
     { title: "Firma de contrato", text: "Formalizamos el alcance y las condiciones." },
     { title: "Entrega de insumos", text: "Nos compartes la base de datos y tu script, si lo tienes." },
-    {
-      title: "Configuración y capacitación",
-      text: "72 horas para configurar la plataforma y capacitar al equipo.",
-      badge: "72 h",
-    },
+    { title: "Configuración y capacitación", text: "Configuramos la plataforma y capacitamos al equipo." },
     { title: "Salida a operación", text: "Arrancamos tu campaña y empezamos a reportar." },
   ],
   agreement:
@@ -135,8 +131,6 @@ export const workflow = {
 
 /* Incluido en todas las campañas (brochure de ventas). */
 export const included = {
-  setupHours: 72,
-  setupText: "para configurar la plataforma y capacitar al equipo.",
   items: [
     { key: "reportes", title: "Reportes diarios", text: "Reportes de gestión detallados todos los días." },
     { key: "dashboard", title: "Dashboard en línea", text: "Toda la gestión de tu campaña, visible en línea." },
@@ -213,10 +207,6 @@ export const services: Service[] = [
           {
             title: "Reportes diarios y dashboard en línea",
             text: "Ves toda la gestión comercial cada día, sin esperar al cierre del mes.",
-          },
-          {
-            title: "Salida ágil",
-            text: "72 horas para configurar la plataforma y capacitar al equipo.",
           },
         ],
         purpose: "Convertimos cada contacto en una oportunidad de negocio.",

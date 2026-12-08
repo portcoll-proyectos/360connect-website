@@ -568,204 +568,9 @@ main > .page-cta:last-child {
   color: var(--ink-muted);
 }
 
-.journey-steps {
-  --rise: clamp(28px, 4.2vw, 68px);
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(18px, 2.2vw, 32px);
-  align-items: end;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.journey-step {
-  display: flex;
-  flex-direction: column;
-  margin-bottom: calc(var(--i) * var(--rise));
-}
-
-.journey-copy {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.journey-icon {
-  display: grid;
-  place-items: center;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--tone) 10%, transparent);
-  color: var(--tone);
-  transition:
-    background-color 0.4s var(--ease-soft),
-    color 0.4s var(--ease-soft),
-    transform 0.5s var(--ease),
-    box-shadow 0.4s var(--ease-soft);
-}
-
-.journey-icon svg {
-  transition: transform 0.5s var(--ease);
-}
-
-/* El título del servicio, con una línea que se llena al pasar el cursor. */
-.journey-copy h3 {
-  position: relative;
-  width: 100%;
-  margin-top: 16px;
-  padding-top: 14px;
-  font-size: clamp(1.2rem, 1.6vw, 1.45rem);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  color: var(--tone);
-}
-
-.journey-copy h3::before,
-.journey-copy h3::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: var(--tone);
-}
-
-.journey-copy h3::before {
-  opacity: 0.3;
-}
-
-.journey-copy h3::after {
-  transform: scaleX(0.28);
-  transform-origin: left center;
-  transition: transform 0.7s var(--ease);
-}
-
-.journey-summary {
-  margin-top: 10px;
-  font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--ink-muted);
-}
-
-.journey-offers {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 16px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.journey-offers li {
-  padding: 5px 10px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--surface);
-  font-size: 12.5px;
-  font-weight: 500;
-  color: var(--ink);
-}
-
-.journey-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 18px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--tone);
-  text-underline-offset: 4px;
-}
-
-.journey-link:hover {
-  text-decoration: underline;
-}
-
-.journey-link svg {
-  transition: translate 220ms var(--ease);
-}
-
-.journey-link:hover svg {
-  translate: 3px 0;
-}
-
-/* El escalón: una losa vista en perspectiva con el número de paso. */
-.journey-slab {
-  position: relative;
-  height: clamp(96px, 9.5vw, 140px);
-  margin-top: clamp(18px, 2vw, 28px);
-  perspective: 900px;
-}
-
-.journey-slab span {
-  position: absolute;
-  inset: 0 6%;
-  display: grid;
-  place-items: center;
-  border-radius: 10px;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--tone) 72%, #ffffff), var(--tone));
-  box-shadow:
-    9px 12px 0 color-mix(in srgb, var(--tone) 72%, #000000),
-    30px 48px 44px -12px rgba(12, 36, 73, 0.2);
-  color: #ffffff;
-  font-size: clamp(3rem, 5vw, 4.8rem);
-  font-weight: 800;
-  line-height: 1;
-  transform: rotateX(56deg) rotateZ(-32deg);
-}
-
 @media (max-width: 980px) {
   .journey-heading {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .journey-steps {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 48px;
-  }
-
-  .journey-step {
-    margin-bottom: 0;
-  }
-}
-
-@media (max-width: 600px) {
-  .journey-steps {
-    grid-template-columns: minmax(0, 1fr);
-    row-gap: 40px;
-  }
-
-  .journey-step {
-    display: grid;
-    grid-template-columns: 64px minmax(0, 1fr);
-    gap: 18px;
-    align-items: start;
-  }
-
-  .journey-slab {
-    order: -1;
-    height: 64px;
-    margin: 0;
-    perspective: none;
-  }
-
-  .journey-slab span {
-    inset: 0;
-    font-size: 2rem;
-    transform: none;
-    box-shadow: 4px 5px 0 color-mix(in srgb, var(--tone) 72%, #000000);
-  }
-
-  .journey-icon {
-    display: none;
-  }
-
-  .journey-copy h3 {
-    margin-top: 0;
   }
 }
 
@@ -1451,112 +1256,6 @@ main > .page-cta:last-child {
   }
 }
 
-/* ---------- Servicios: hover del escalón ---------- */
-
-.journey-step {
-  position: relative;
-  cursor: pointer;
-  /* Se atenúa con filter: opacity la anima GSAP en la entrada. */
-  transition: filter 0.4s var(--ease-soft);
-}
-
-/* Todo el escalón lleva al servicio. */
-.journey-link::after {
-  content: "";
-  position: absolute;
-  inset: -12px;
-  z-index: 1;
-}
-
-.journey-link {
-  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
-  padding-bottom: 3px;
-  transition: background-size 0.45s var(--ease);
-}
-
-.journey-link:hover {
-  text-decoration: none;
-}
-
-.journey-offers li {
-  transition:
-    border-color 0.3s var(--ease-soft),
-    color 0.3s var(--ease-soft),
-    transform 0.35s var(--ease);
-  transition-delay: calc(var(--n, 0) * 45ms);
-}
-
-.journey-slab span {
-  transition:
-    transform 0.6s var(--ease),
-    box-shadow 0.6s var(--ease),
-    filter 0.4s var(--ease-soft);
-}
-
-.journey-step:is(:hover, :focus-within, .is-active) .journey-icon {
-  background: var(--tone);
-  color: #fff;
-  transform: translateY(-6px);
-  box-shadow: 0 14px 26px -12px var(--tone);
-}
-
-.journey-step:is(:hover, :focus-within, .is-active) .journey-icon svg {
-  transform: rotate(-10deg) scale(1.06);
-}
-
-.journey-step:is(:hover, :focus-within, .is-active) h3::after {
-  transform: scaleX(1);
-}
-
-.journey-step:is(:hover, :focus-within, .is-active) .journey-offers li {
-  border-color: var(--tone);
-  color: var(--tone);
-  transform: translateY(-2px);
-}
-
-.journey-step:is(:hover, :focus-within, .is-active) .journey-link {
-  background-size: 100% 2px;
-}
-
-.journey-step:is(:hover, :focus-within, .is-active) .journey-link svg {
-  translate: 5px 0;
-}
-
-.journey-link:focus-visible {
-  outline: 2px solid var(--tone);
-  outline-offset: 4px;
-}
-
-@media (min-width: 601px) {
-  /* El escalón se levanta, como si lo pisaras. */
-  .journey-step:is(:hover, :focus-within, .is-active) .journey-slab span {
-    transform: rotateX(56deg) rotateZ(-32deg) translateZ(22px);
-    box-shadow:
-      9px 12px 0 color-mix(in srgb, var(--tone) 72%, #000000),
-      44px 70px 50px -14px rgba(12, 36, 73, 0.28);
-    filter: brightness(1.08);
-  }
-}
-
-@media (hover: hover) {
-  .journey-steps:has(.journey-step:hover) .journey-step:not(:hover) {
-    filter: opacity(0.5) saturate(0.6);
-  }
-}
-
-/* Al bajar o subir por la sección, se resalta un servicio a la vez
-   (components/JourneyHighlight.tsx). */
-.journey-steps.is-live .journey-step:not(.is-active) {
-  filter: opacity(0.5) saturate(0.6);
-}
-
-/* El botón del video queda por encima del enlace que cubre el escalón. */
-.journey-copy .video-btn {
-  position: relative;
-  z-index: 2;
-  margin-top: 14px;
-}
-
 /* ---------- Botón y ventana de video ---------- */
 
 .video-btn {
@@ -1945,7 +1644,7 @@ main > .page-cta:last-child {
 
 .included {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(24px, 3.4vw, 56px);
   align-items: center;
   margin: 0;
@@ -2198,13 +1897,6 @@ main > .page-cta:last-child {
     display: none;
   }
 
-  .included {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  }
-
-  .included-figure {
-    grid-column: 1 / -1;
-  }
 }
 
 @media (max-width: 760px) {
@@ -2311,4 +2003,277 @@ main > .page-cta:last-child {
 
 .svc-summary-wrap .video-btn {
   margin-top: 16px;
+}
+
+/* ---------- Servicios: paneles horizontales (components/ServicePanels.tsx) ---------- */
+
+.hp {
+  --hp-inset: max(var(--gutter), calc((100vw - var(--container)) / 2));
+  position: relative;
+}
+
+.hp-track {
+  display: grid;
+  gap: 22px;
+  margin: 0;
+  padding: 0 var(--gutter);
+  list-style: none;
+}
+
+.hp-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(20px, 3vw, 44px);
+  padding: clamp(24px, 3.4vw, 48px);
+  border-radius: 22px;
+  overflow: hidden;
+  background:
+    radial-gradient(900px 520px at 85% 50%, color-mix(in srgb, var(--tone) 55%, transparent), transparent 70%),
+    #0b2147;
+  color: #fff;
+}
+
+/* El video, entero y sin nada encima, en un marco 16:9 a la derecha. */
+.hp-video {
+  grid-column: 2;
+  grid-row: 1;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  background: #061430;
+  object-fit: cover;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transform: scale(0.94);
+  transition: transform 0.9s var(--ease);
+}
+
+.hp-panel.is-active .hp-video {
+  transform: scale(1);
+}
+
+.hp-copy {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.hp-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.hp-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #0b2147;
+}
+
+.hp-copy h3 {
+  margin-top: 18px;
+  font-size: clamp(2.2rem, 4.4vw, 3.9rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.hp-tagline {
+  margin-top: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #5fe0c9;
+}
+
+.hp-summary {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.hp-offers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hp-offers li {
+  padding: 5px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.hp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.hp-video-btn {
+  --tone: #0b2147;
+  border-color: #fff;
+  background: #fff;
+  color: #0b2147;
+  font-size: 14px;
+}
+
+.hp-video-btn .video-btn-icon {
+  background: var(--accent);
+  color: #0b2147;
+}
+
+.hp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
+  padding-bottom: 3px;
+  transition: background-size 0.45s var(--ease);
+}
+
+.hp-link:hover {
+  background-size: 100% 2px;
+}
+
+.hp-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Barra de avance: un tramo por servicio; cada uno lleva a su panel. */
+.hp-progress {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  width: min(var(--container), calc(100% - var(--gutter) * 2));
+  margin: 22px auto 0;
+}
+
+.hp-progress button {
+  display: grid;
+  gap: 10px;
+  padding: 0 0 4px;
+  border: 0;
+  background: none;
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.3s var(--ease-soft);
+}
+
+.hp-bar {
+  position: relative;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.hp-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--tone);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.6s var(--ease);
+}
+
+.hp-progress button.is-active {
+  color: var(--azul-corporativo);
+}
+
+.hp-progress button.is-active .hp-bar::after {
+  transform: scaleX(1);
+}
+
+.hp-progress button:hover {
+  color: var(--azul-corporativo);
+}
+
+.hp-progress button:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* Escritorio: la sección queda fija y los paneles corren en horizontal. */
+.hp.is-horizontal {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: calc(100svh - 78px);
+  padding: 18px 0 22px;
+}
+
+.hp.is-horizontal .hp-track {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  max-height: 680px;
+  padding: 0 var(--hp-inset);
+  width: max-content;
+  will-change: transform;
+}
+
+.hp.is-horizontal .hp-panel {
+  flex: none;
+  width: min(1080px, 76vw);
+  min-height: 0;
+  height: 100%;
+  transition: filter 0.5s var(--ease-soft);
+}
+
+.hp.is-horizontal .hp-panel:not(.is-active) {
+  filter: saturate(0.55) brightness(0.8);
+}
+
+.hp.is-horizontal .hp-progress {
+  flex: none;
+}
+
+/* Sin la versión horizontal, la barra de avance no hace falta. */
+.hp:not(.is-horizontal) .hp-progress {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .hp-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hp-video {
+    grid-column: 1;
+    grid-row: 1;
+    transform: none;
+  }
+
+  .hp-copy {
+    grid-row: 2;
+  }
 }

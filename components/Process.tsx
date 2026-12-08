@@ -2,7 +2,7 @@ import { workflow } from "@/lib/content";
 import Included from "./Included";
 
 /* Cómo arranca una campaña: seis pasos en orden (la numeración es real).
-   La línea se dibuja al entrar y el paso de las 72 horas lleva su marca. */
+   La línea se dibuja al entrar. */
 export default function Process({ withIncluded = false }: { withIncluded?: boolean }) {
   return (
     <section className="process" id="como-trabajamos" aria-labelledby="proceso-title">
@@ -18,15 +18,10 @@ export default function Process({ withIncluded = false }: { withIncluded?: boole
           <span className="process-track" aria-hidden="true" data-reveal-line />
           <ol className="process-steps" data-reveal-group>
             {workflow.steps.map((step, index) => (
-              <li
-                key={step.title}
-                className={"badge" in step ? "process-step is-key" : "process-step"}
-                data-reveal-item
-              >
+              <li key={step.title} className="process-step" data-reveal-item>
                 <span className="process-num" aria-hidden="true">
                   {index + 1}
                 </span>
-                {"badge" in step ? <span className="process-badge">{step.badge}</span> : null}
                 <h3>{step.title}</h3>
                 <p>{step.text}</p>
               </li>
