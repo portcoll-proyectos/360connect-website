@@ -233,8 +233,8 @@ export default function Hero() {
             </span>
           </h1>
           <p className="hero-lead">
-            Voz, WhatsApp, correo, agentes virtuales y links de pago convergen en una sola operación de
-            360°: atención, ventas, back office y cobranza, con datos e inteligencia artificial.
+            Vendemos, atendemos, operamos y cobramos por ti en todos los canales, con datos e
+            inteligencia artificial que convierten cada contacto en ingresos.
           </p>
           <div className="hero-actions">
             <Link href="#contacto" className="btn btn-primary btn-lg">
